@@ -7,7 +7,7 @@ gemspec
 group :development, :test do
   gem "minitest", "~> 6.0"
   gem "rake", "~> 13.0"
-  gem "rubocop", "~> 1.88"
+  gem "rubocop", "~> 1.89"
   gem "simplecov", "~> 1.0", require: false
   gem "webmock", "~> 3.20"
   gem "yard", "~> 0.9"
