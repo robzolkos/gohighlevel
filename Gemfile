@@ -9,7 +9,7 @@ group :development, :test do
   gem "rake", "~> 13.0"
   gem "rubocop", "~> 1.88"
   gem "simplecov", "~> 1.0", require: false
-  gem "webmock", "~> 3.20"
+  gem "webmock", "~> 3.26"
   gem "yard", "~> 0.9"
 
   # Storage backends — runtime-optional for users; required here so the
