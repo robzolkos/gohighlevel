@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      CreateCalendarResourceDTO = Data.define(:location_id, :name, :description, :quantity, :out_of_service, :capacity, :calendar_ids)
+      CreateCalendarResourceDto = Data.define(:location_id, :name, :description, :quantity, :out_of_service, :capacity, :calendar_ids)
     end
   end
 end

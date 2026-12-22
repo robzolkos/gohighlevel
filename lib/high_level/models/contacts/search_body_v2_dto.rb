@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Contacts
-      SearchBodyV2DTO = Data.define
+      SearchBodyV2Dto = Data.define
     end
   end
 end

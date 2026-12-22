@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetInstagramAccountsResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetInstagramAccountsResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

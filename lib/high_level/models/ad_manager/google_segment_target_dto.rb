@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleSegmentTargetDTO = Data.define(:type, :id)
+      GoogleSegmentTargetDto = Data.define(:type, :id)
     end
   end
 end

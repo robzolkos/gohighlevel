@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      SepaDirectDebitDTO = Data.define(:bank_code, :last4, :branch_code)
+      SepaDirectDebitDto = Data.define(:bank_code, :last4, :branch_code)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      FaqResponseDTO = Data.define(:id, :question, :question_lower_case, :answer, :knowledge_base_id, :location_id, :trained_url_id, :deleted, :created_at, :updated_at)
+      FaqResponseDto = Data.define(:id, :question, :question_lower_case, :answer, :knowledge_base_id, :location_id, :trained_url_id, :deleted, :created_at, :updated_at)
     end
   end
 end

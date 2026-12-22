@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      DiscoverWebsiteResponseDTO = Data.define(:success, :data)
+      DiscoverWebsiteResponseDto = Data.define(:success, :data)
     end
   end
 end

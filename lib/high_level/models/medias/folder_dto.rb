@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Medias
-      FolderDTO = Data.define(:alt_id, :alt_type, :name, :parent_id, :type, :deleted, :pending_upload, :category, :sub_category, :is_private, :relocated_folder, :migration_completed, :app_folder, :is_essential, :status, :last_updated_by)
+      FolderDto = Data.define(:alt_id, :alt_type, :name, :parent_id, :type, :deleted, :pending_upload, :category, :sub_category, :is_private, :relocated_folder, :migration_completed, :app_folder, :is_essential, :status, :last_updated_by)
     end
   end
 end

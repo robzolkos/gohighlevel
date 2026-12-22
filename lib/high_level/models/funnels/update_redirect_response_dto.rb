@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Funnels
-      UpdateRedirectResponseDTO = Data.define(:data)
+      UpdateRedirectResponseDto = Data.define(:data)
     end
   end
 end

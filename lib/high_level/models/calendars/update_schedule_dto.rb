@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      UpdateScheduleDTO = Data.define(:name, :rules, :timezone)
+      UpdateScheduleDto = Data.define(:name, :rules, :timezone)
     end
   end
 end

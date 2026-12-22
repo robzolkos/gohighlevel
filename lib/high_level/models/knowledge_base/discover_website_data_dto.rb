@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      DiscoverWebsiteDataDTO = Data.define(:operation_id, :status, :url)
+      DiscoverWebsiteDataDto = Data.define(:operation_id, :status, :url)
     end
   end
 end

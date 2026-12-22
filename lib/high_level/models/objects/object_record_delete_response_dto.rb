@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      ObjectRecordDeleteResponseDTO = Data.define(:id, :success)
+      ObjectRecordDeleteResponseDto = Data.define(:id, :success)
     end
   end
 end

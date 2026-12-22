@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      UpdateFollowupSettingsDTO = Data.define(:action_ids, :followup_settings)
+      UpdateFollowupSettingsDto = Data.define(:action_ids, :followup_settings)
     end
   end
 end

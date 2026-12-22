@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      CSVResponseSchema = Data.define(:csv)
+      CsvResponseSchema = Data.define(:csv)
     end
   end
 end

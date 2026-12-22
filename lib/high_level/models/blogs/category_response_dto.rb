@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      CategoryResponseDTO = Data.define(:id, :label, :location_id, :updated_at, :canonical_link, :url_slug)
+      CategoryResponseDto = Data.define(:id, :label, :location_id, :updated_at, :canonical_link, :url_slug)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      CSVPostSchema = Data.define(:account_ids, :link, :medias, :schedule_date, :summary, :follow_up_comment, :type, :tiktok_post_details, :gmb_post_details, :error_message)
+      CsvPostSchema = Data.define(:account_ids, :link, :medias, :schedule_date, :summary, :follow_up_comment, :type, :tiktok_post_details, :gmb_post_details, :error_message)
     end
   end
 end

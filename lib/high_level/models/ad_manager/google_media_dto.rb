@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleMediaDTO = Data.define(:type, :src, :is_logo, :error, :url, :image_type)
+      GoogleMediaDto = Data.define(:type, :src, :is_logo, :error, :url, :image_type)
     end
   end
 end

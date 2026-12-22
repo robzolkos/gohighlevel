@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleBudgetDTO = Data.define(:budget_type, :amount, :schedule_start_date, :schedule_end_date)
+      GoogleBudgetDto = Data.define(:budget_type, :amount, :schedule_start_date, :schedule_end_date)
     end
   end
 end

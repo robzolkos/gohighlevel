@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Contacts
-      UpdateTagsResponseDTO = Data.define(:succeded, :error_count, :responses)
+      UpdateTagsResponseDto = Data.define(:succeded, :error_count, :responses)
     end
   end
 end

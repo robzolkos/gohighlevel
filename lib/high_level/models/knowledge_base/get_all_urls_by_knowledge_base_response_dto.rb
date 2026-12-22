@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      GetAllUrlsByKnowledgeBaseResponseDTO = Data.define(:count, :urls)
+      GetAllUrlsByKnowledgeBaseResponseDto = Data.define(:count, :urls)
     end
   end
 end

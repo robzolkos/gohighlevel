@@ -187,7 +187,9 @@ class Generator
   end
 
   def render_model(name, schema)
-    fields = (schema["properties"] || {}).keys.map { |k| ":#{snake_case(k)}" }
+    # Specs can carry both `id` and `_id`, which snake-case to one member;
+    # Data.define raises on duplicates.
+    fields = (schema["properties"] || {}).keys.map { |k| ":#{snake_case(k)}" }.uniq
     body = fields.any? ? "Data.define(#{fields.join(", ")})" : "Data.define"
 
     <<~RUBY
@@ -199,11 +201,19 @@ class Generator
       module HighLevel
         module Models
           module #{pascal_case(@app_slug)}
-            #{name} = #{body}
+            #{model_constant(name)} = #{body}
           end
         end
       end
     RUBY
+  end
+
+  # Zeitwerk derives the constant from the file name, so derive it the same
+  # way: `AdCampaignDTO` lives in ad_campaign_dto.rb and must be
+  # `AdCampaignDto`. This also upcases schemas like `campaignsSchema`, which
+  # would otherwise be emitted as a local variable.
+  def model_constant(name)
+    snake_case(name).split("_").map(&:capitalize).join
   end
 
   def object_schema?(schema)
@@ -246,7 +256,7 @@ def rubocop_autocorrect!(files)
   return if status.success?
 
   warn out
-  warn "rubocop autocorrect failed — generated files may still need manual review"
+  abort "rubocop autocorrect failed — generated files are unformatted (is `bundle install` up to date?)"
 end
 
 def emit_resource_registry(app_names, sha)

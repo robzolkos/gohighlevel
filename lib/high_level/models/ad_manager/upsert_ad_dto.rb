@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertAdDTO = Data.define(:id, :location_id, :name, :primary_text, :headline, :description, :image_url, :media_type, :media, :multi_advertiser_ads, :campaign_id, :adset_id, :cta, :conversation_form_id, :destination_link, :destination_form_id)
+      UpsertAdDto = Data.define(:id, :location_id, :name, :primary_text, :headline, :description, :image_url, :media_type, :media, :multi_advertiser_ads, :campaign_id, :adset_id, :cta, :conversation_form_id, :destination_link, :destination_form_id)
     end
   end
 end

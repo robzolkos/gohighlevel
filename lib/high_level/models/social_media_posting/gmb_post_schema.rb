@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GMBPostSchema = Data.define(:gmb_event_type, :title, :offer_title, :start_date, :end_date, :terms_conditions, :url, :coupon_code, :redeem_online_url, :action_type)
+      GmbPostSchema = Data.define(:gmb_event_type, :title, :offer_title, :start_date, :end_date, :terms_conditions, :url, :coupon_code, :redeem_online_url, :action_type)
     end
   end
 end

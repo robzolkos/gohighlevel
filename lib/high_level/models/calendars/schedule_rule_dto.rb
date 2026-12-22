@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      ScheduleRuleDTO = Data.define(:type, :intervals, :date, :day)
+      ScheduleRuleDto = Data.define(:type, :intervals, :date, :day)
     end
   end
 end

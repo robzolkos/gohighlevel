@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      CrawlingAggregateDTO = Data.define(:id, :records)
+      CrawlingAggregateDto = Data.define(:id, :records)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      CSVDefaultDTO = Data.define(:user_id)
+      CsvDefaultDto = Data.define(:user_id)
     end
   end
 end

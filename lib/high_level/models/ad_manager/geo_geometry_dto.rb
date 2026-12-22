@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GeoGeometryDTO = Data.define(:location, :location_type, :viewport)
+      GeoGeometryDto = Data.define(:location, :location_type, :viewport)
     end
   end
 end

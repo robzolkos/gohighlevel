@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Marketplace
-      GetRebillingConfigResponseDTO = Data.define(:plans)
+      GetRebillingConfigResponseDto = Data.define(:plans)
     end
   end
 end

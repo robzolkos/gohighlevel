@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      CustomActionParameterDTO = Data.define(:name, :description, :type, :example)
+      CustomActionParameterDto = Data.define(:name, :description, :type, :example)
     end
   end
 end

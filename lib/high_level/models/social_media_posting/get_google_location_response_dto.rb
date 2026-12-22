@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetGoogleLocationResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetGoogleLocationResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

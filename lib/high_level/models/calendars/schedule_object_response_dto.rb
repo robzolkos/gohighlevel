@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      ScheduleObjectResponseDTO = Data.define(:id, :name, :location_id, :rules, :timezone, :date_added, :date_updated, :user_id, :calendar_ids, :deleted)
+      ScheduleObjectResponseDto = Data.define(:id, :name, :location_id, :rules, :timezone, :date_added, :date_updated, :user_id, :calendar_ids, :deleted)
     end
   end
 end

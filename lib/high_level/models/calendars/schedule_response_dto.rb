@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      ScheduleResponseDTO = Data.define(:schedule)
+      ScheduleResponseDto = Data.define(:schedule)
     end
   end
 end

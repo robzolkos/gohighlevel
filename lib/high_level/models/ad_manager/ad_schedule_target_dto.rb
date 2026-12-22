@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AdScheduleTargetDTO = Data.define(:start_minute, :end_minute, :day_of_week, :start_hour, :end_hour)
+      AdScheduleTargetDto = Data.define(:start_minute, :end_minute, :day_of_week, :start_hour, :end_hour)
     end
   end
 end

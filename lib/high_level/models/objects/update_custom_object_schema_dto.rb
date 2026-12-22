@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      UpdateCustomObjectSchemaDTO = Data.define(:labels, :description, :location_id, :searchable_properties)
+      UpdateCustomObjectSchemaDto = Data.define(:labels, :description, :location_id, :searchable_properties)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      TrainDiscoveredUrlsDTO = Data.define(:location_id, :url_ids, :knowledge_base_id, :operation_id)
+      TrainDiscoveredUrlsDto = Data.define(:location_id, :url_ids, :knowledge_base_id, :operation_id)
     end
   end
 end

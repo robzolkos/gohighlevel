@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CreateLeadFormDTO = Data.define(:type, :name, :location_id, :greeting_card, :questions, :question_page_headline, :privacy_policy_link, :privacy_policy_text, :custom_disclaimer, :thank_you_page)
+      CreateLeadFormDto = Data.define(:type, :name, :location_id, :greeting_card, :questions, :question_page_headline, :privacy_policy_link, :privacy_policy_text, :custom_disclaimer, :thank_you_page)
     end
   end
 end

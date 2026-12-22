@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      DeleteCsvResponseDTO = Data.define(:success, :status_code, :message, :results)
+      DeleteCsvResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

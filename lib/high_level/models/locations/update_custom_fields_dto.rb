@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      UpdateCustomFieldsDTO = Data.define(:name, :placeholder, :accepted_format, :is_multiple_file, :max_number_of_files, :text_box_list_options, :position, :model)
+      UpdateCustomFieldsDto = Data.define(:name, :placeholder, :accepted_format, :is_multiple_file, :max_number_of_files, :text_box_list_options, :position, :model)
     end
   end
 end

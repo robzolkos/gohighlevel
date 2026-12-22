@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Products
-      ProductSEODto = Data.define(:title, :description)
+      ProductSeoDto = Data.define(:title, :description)
     end
   end
 end

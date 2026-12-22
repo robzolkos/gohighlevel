@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      CreatePublicAgentDTO = Data.define(:location_id, :name, :description, :agency_id, :author_id, :author_name, :author_email, :status, :version, :nodes, :edges)
+      CreatePublicAgentDto = Data.define(:location_id, :name, :description, :agency_id, :author_id, :author_name, :author_email, :status, :version, :nodes, :edges)
     end
   end
 end

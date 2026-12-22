@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      SMSParameters = Data.define(:trigger_prompt, :trigger_message, :message_body)
+      SmsParameters = Data.define(:trigger_prompt, :trigger_message, :message_body)
     end
   end
 end

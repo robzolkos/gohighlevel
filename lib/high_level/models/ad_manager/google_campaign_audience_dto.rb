@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleCampaignAudienceDTO = Data.define(:geo_locations, :locales, :gender, :age_range, :segments, :target_interests)
+      GoogleCampaignAudienceDto = Data.define(:geo_locations, :locales, :gender, :age_range, :segments, :target_interests)
     end
   end
 end

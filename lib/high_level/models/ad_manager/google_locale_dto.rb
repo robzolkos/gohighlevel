@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleLocaleDTO = Data.define(:name, :key, :id, :resource_name)
+      GoogleLocaleDto = Data.define(:name, :key, :id, :resource_name)
     end
   end
 end

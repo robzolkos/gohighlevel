@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UnitCostDTO = Data.define(:amount)
+      UnitCostDto = Data.define(:amount)
     end
   end
 end

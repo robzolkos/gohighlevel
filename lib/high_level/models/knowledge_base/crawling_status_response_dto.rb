@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      CrawlingStatusResponseDTO = Data.define(:success, :data)
+      CrawlingStatusResponseDto = Data.define(:success, :data)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleTargetInterestsDTO = Data.define(:affinity, :in_market)
+      GoogleTargetInterestsDto = Data.define(:affinity, :in_market)
     end
   end
 end

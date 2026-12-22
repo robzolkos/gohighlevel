@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleCarouselCardDTO = Data.define(:headline, :final_url, :call_to_action_label, :media)
+      GoogleCarouselCardDto = Data.define(:headline, :final_url, :call_to_action_label, :media)
     end
   end
 end

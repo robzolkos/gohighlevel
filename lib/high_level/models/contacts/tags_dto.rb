@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Contacts
-      TagsDTO = Data.define(:tags)
+      TagsDto = Data.define(:tags)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      ExecutePublicAgentResponseDTO = Data.define(:success, :execution_id, :interaction_id, :response, :type, :next_expected_input, :goal_completion, :execution_status, :flow_switch, :attachments, :generative_outputs)
+      ExecutePublicAgentResponseDto = Data.define(:success, :execution_id, :interaction_id, :response, :type, :next_expected_input, :goal_completion, :execution_status, :flow_switch, :attachments, :generative_outputs)
     end
   end
 end

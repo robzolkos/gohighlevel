@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      EmployeeListItemDTO = Data.define(:id, :name, :business_name, :mode, :channels, :wait_time, :wait_time_unit, :sleep_enabled, :sleep_time, :sleep_time_unit, :actions, :is_primary, :auto_pilot_max_messages, :goal, :knowledge_base_ids, :created_at, :updated_at, :sleep_on_manual_message, :sleep_on_workflow_message)
+      EmployeeListItemDto = Data.define(:id, :name, :business_name, :mode, :channels, :wait_time, :wait_time_unit, :sleep_enabled, :sleep_time, :sleep_time_unit, :actions, :is_primary, :auto_pilot_max_messages, :goal, :knowledge_base_ids, :created_at, :updated_at, :sleep_on_manual_message, :sleep_on_workflow_message)
     end
   end
 end

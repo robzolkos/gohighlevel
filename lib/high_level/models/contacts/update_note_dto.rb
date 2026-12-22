@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Contacts
-      UpdateNoteDTO = Data.define(:user_id, :body, :title, :color, :pinned)
+      UpdateNoteDto = Data.define(:user_id, :body, :title, :color, :pinned)
     end
   end
 end

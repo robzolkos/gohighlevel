@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleAdGroupAudienceDTO = Data.define(:geo_locations, :locales)
+      GoogleAdGroupAudienceDto = Data.define(:geo_locations, :locales)
     end
   end
 end

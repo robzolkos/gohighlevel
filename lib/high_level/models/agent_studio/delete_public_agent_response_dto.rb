@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      DeletePublicAgentResponseDTO = Data.define(:success, :message, :agent_id)
+      DeletePublicAgentResponseDto = Data.define(:success, :message, :agent_id)
     end
   end
 end

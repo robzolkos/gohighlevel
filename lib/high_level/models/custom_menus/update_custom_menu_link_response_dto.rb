@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomMenus
-      UpdateCustomMenuLinkResponseDTO = Data.define(:success, :custom_menu)
+      UpdateCustomMenuLinkResponseDto = Data.define(:success, :custom_menu)
     end
   end
 end

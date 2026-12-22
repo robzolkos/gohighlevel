@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module BrandBoards
-      GetBrandBoardSuccessDTO = Data.define(:id, :location_id, :name, :logos, :colors, :fonts, :default, :deleted, :parent_id, :folder_id, :origin_id, :meta, :created_at, :updated_at)
+      GetBrandBoardSuccessDto = Data.define(:id, :location_id, :name, :logos, :colors, :fonts, :default, :deleted, :parent_id, :folder_id, :origin_id, :meta, :created_at, :updated_at)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GeoAddressComponentDTO = Data.define(:long_name, :short_name, :types)
+      GeoAddressComponentDto = Data.define(:long_name, :short_name, :types)
     end
   end
 end

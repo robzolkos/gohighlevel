@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      RecordByIdResponseDTO = Data.define(:record)
+      RecordByIdResponseDto = Data.define(:record)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudienceInterestDTO = Data.define(:id, :name, :type)
+      AudienceInterestDto = Data.define(:id, :name, :type)
     end
   end
 end

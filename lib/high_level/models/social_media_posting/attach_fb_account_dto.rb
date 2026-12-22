@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      AttachFBAccountDTO = Data.define(:type, :origin_id, :name, :avatar, :company_id)
+      AttachFbAccountDto = Data.define(:type, :origin_id, :name, :avatar, :company_id)
     end
   end
 end

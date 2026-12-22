@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      FacebookAudienceDTO = Data.define(:geo_locations, :locales, :placements, :placement_type, :lookalike, :retargeting, :interests, :age_min, :age_max, :genders)
+      FacebookAudienceDto = Data.define(:geo_locations, :locales, :placements, :placement_type, :lookalike, :retargeting, :interests, :age_min, :age_max, :genders)
     end
   end
 end

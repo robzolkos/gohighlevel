@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Funnels
-      FunnelPageCountResponseDTO = Data.define(:count)
+      FunnelPageCountResponseDto = Data.define(:count)
     end
   end
 end

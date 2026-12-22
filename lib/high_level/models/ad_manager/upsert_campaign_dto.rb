@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertCampaignDTO = Data.define(:id, :location_id, :name, :objective, :special_ad_categories, :source)
+      UpsertCampaignDto = Data.define(:id, :location_id, :name, :objective, :special_ad_categories, :source)
     end
   end
 end

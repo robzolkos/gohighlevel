@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Forms
-      Data.define(:submissions_other_field, :custom_field_id, :event_data, :fields_ori_sequance)
+      OthersSchema = Data.define(:submissions_other_field, :custom_field_id, :event_data, :fields_ori_sequance)
     end
   end
 end

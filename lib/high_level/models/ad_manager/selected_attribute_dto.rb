@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      SelectedAttributeDTO = Data.define(:urn, :name, :category_name, :facet)
+      SelectedAttributeDto = Data.define(:urn, :name, :category_name, :facet)
     end
   end
 end

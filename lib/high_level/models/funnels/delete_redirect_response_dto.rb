@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Funnels
-      DeleteRedirectResponseDTO = Data.define(:data)
+      DeleteRedirectResponseDto = Data.define(:data)
     end
   end
 end

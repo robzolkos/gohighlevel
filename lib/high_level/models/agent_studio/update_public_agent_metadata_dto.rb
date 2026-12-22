@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      UpdatePublicAgentMetadataDTO = Data.define(:location_id, :name, :description, :status)
+      UpdatePublicAgentMetadataDto = Data.define(:location_id, :name, :description, :status)
     end
   end
 end

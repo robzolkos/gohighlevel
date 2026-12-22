@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      AuthorResponseDTO = Data.define(:id, :name, :location_id, :updated_at, :canonical_link)
+      AuthorResponseDto = Data.define(:id, :name, :location_id, :updated_at, :canonical_link)
     end
   end
 end

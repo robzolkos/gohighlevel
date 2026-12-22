@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomFields
-      CustomFieldsResponseDTO = Data.define(:fields, :folders)
+      CustomFieldsResponseDto = Data.define(:fields, :folders)
     end
   end
 end

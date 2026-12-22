@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Campaigns
-      Data.define(:id, :name, :status, :location_id)
+      CampaignsSchema = Data.define(:id, :name, :status, :location_id)
     end
   end
 end

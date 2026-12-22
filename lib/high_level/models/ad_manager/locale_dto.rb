@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LocaleDTO = Data.define(:country, :language)
+      LocaleDto = Data.define(:country, :language)
     end
   end
 end

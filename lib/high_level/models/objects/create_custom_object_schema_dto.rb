@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      CreateCustomObjectSchemaDTO = Data.define(:labels, :key, :description, :location_id, :primary_display_property_details)
+      CreateCustomObjectSchemaDto = Data.define(:labels, :key, :description, :location_id, :primary_display_property_details)
     end
   end
 end

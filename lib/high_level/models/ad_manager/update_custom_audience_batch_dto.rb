@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpdateCustomAudienceBatchDTO = Data.define(:location_id, :csv_path, :operation_type, :smartlist_ids, :dynamic_audience)
+      UpdateCustomAudienceBatchDto = Data.define(:location_id, :csv_path, :operation_type, :smartlist_ids, :dynamic_audience)
     end
   end
 end

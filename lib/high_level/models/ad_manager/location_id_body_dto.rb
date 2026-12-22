@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LocationIdBodyDTO = Data.define(:location_id)
+      LocationIdBodyDto = Data.define(:location_id)
     end
   end
 end

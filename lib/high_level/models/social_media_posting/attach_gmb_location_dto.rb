@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      AttachGMBLocationDTO = Data.define(:location, :account, :company_id)
+      AttachGmbLocationDto = Data.define(:location, :account, :company_id)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertConversionPixelDTO = Data.define(:location_id, :conversion_pixel_id, :name, :ig_user_id, :type)
+      UpsertConversionPixelDto = Data.define(:location_id, :conversion_pixel_id, :name, :ig_user_id, :type)
     end
   end
 end

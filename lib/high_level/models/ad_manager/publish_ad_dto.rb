@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      PublishAdDTO = Data.define(:location_id)
+      PublishAdDto = Data.define(:location_id)
     end
   end
 end

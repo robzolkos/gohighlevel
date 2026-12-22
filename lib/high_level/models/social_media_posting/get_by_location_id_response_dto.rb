@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetByLocationIdResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetByLocationIdResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

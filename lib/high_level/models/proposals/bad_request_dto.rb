@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Proposals
-      BadRequestDTO = Data.define(:status_code, :message)
+      BadRequestDto = Data.define(:status_code, :message)
     end
   end
 end

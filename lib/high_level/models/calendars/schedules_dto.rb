@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      SchedulesDTO = Data.define(:time_offset, :unit)
+      SchedulesDto = Data.define(:time_offset, :unit)
     end
   end
 end

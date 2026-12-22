@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertAudienceDTO = Data.define(:location_id, :resource_name, :name, :dimensions, :exclusion_dimension)
+      UpsertAudienceDto = Data.define(:location_id, :resource_name, :name, :dimensions, :exclusion_dimension)
     end
   end
 end

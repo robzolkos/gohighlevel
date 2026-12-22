@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Marketplace
-      WhitelabelDetailsDTO = Data.define(:domain, :logo_url)
+      WhitelabelDetailsDto = Data.define(:domain, :logo_url)
     end
   end
 end

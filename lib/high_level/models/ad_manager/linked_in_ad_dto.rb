@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LinkedInAdDTO = Data.define(:id, :name, :introductory_text, :destination_url, :call_to_action_label, :destination_form_id, :content_reference_string, :media, :ad_campaign_id, :ad_id, :headline, :publishing_status, :ad_campaign_group_id, :description, :meta, :linked_in_error)
+      LinkedInAdDto = Data.define(:id, :name, :introductory_text, :destination_url, :call_to_action_label, :destination_form_id, :content_reference_string, :media, :ad_campaign_id, :ad_id, :headline, :publishing_status, :ad_campaign_group_id, :description, :meta, :linked_in_error)
     end
   end
 end

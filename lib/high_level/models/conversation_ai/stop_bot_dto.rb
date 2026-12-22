@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      Data.define(:stop_bot_detection_type, :stop_bot_trigger_condition, :reactivate_enabled, :sleep_time_unit, :sleep_time, :enabled, :stop_bot_examples, :final_message, :tags)
+      StopBotDto = Data.define(:stop_bot_detection_type, :stop_bot_trigger_condition, :reactivate_enabled, :sleep_time_unit, :sleep_time, :enabled, :stop_bot_examples, :final_message, :tags)
     end
   end
 end

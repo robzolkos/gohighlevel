@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Opportunities
-      AdditionalDetailsDTO = Data.define(:notes, :tasks, :calendar_events, :un_read_conversations)
+      AdditionalDetailsDto = Data.define(:notes, :tasks, :calendar_events, :un_read_conversations)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      Data.define(:name, :value)
+      CustomValuesDto = Data.define(:name, :value)
     end
   end
 end

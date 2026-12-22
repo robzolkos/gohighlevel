@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      DeleteRecurringTaskResponseDTO = Data.define(:id, :success)
+      DeleteRecurringTaskResponseDto = Data.define(:id, :success)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      FlexibleRuleUserListDTO = Data.define(:inclusive_rule_operator, :inclusive_operands, :exclusive_operands)
+      FlexibleRuleUserListDto = Data.define(:inclusive_rule_operator, :inclusive_operands, :exclusive_operands)
     end
   end
 end

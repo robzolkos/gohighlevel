@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      AttachTiktokAccountDTO = Data.define(:type, :origin_id, :name, :avatar, :verified, :username, :company_id)
+      AttachTiktokAccountDto = Data.define(:type, :origin_id, :name, :avatar, :verified, :username, :company_id)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomMenus
-      GetCustomMenusResponseDTO = Data.define(:custom_menus, :total_links)
+      GetCustomMenusResponseDto = Data.define(:custom_menus, :total_links)
     end
   end
 end

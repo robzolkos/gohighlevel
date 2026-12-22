@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      CalendarNotificationDeleteResponseDTO = Data.define(:message)
+      CalendarNotificationDeleteResponseDto = Data.define(:message)
     end
   end
 end

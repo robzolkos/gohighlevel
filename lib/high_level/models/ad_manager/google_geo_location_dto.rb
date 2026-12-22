@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleGeoLocationDTO = Data.define(:key, :id, :name, :country_name, :type, :radius, :radius_unit, :selection_type, :resource_name, :place_id, :formatted_address, :geometry, :address_components)
+      GoogleGeoLocationDto = Data.define(:key, :id, :name, :country_name, :type, :radius, :radius_unit, :selection_type, :resource_name, :place_id, :formatted_address, :geometry, :address_components)
     end
   end
 end

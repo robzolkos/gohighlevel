@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      FbSetDefaultPageBodyDTO = Data.define(:page_id)
+      FbSetDefaultPageBodyDto = Data.define(:page_id)
     end
   end
 end

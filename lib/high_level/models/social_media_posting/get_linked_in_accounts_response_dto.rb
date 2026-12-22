@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetLinkedInAccountsResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetLinkedInAccountsResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

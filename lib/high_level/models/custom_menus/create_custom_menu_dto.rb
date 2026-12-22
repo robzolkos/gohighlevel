@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomMenus
-      CreateCustomMenuDTO = Data.define(:title, :url, :icon, :show_on_company, :show_on_location, :show_to_all_locations, :open_mode, :locations, :user_role, :allow_camera, :allow_microphone)
+      CreateCustomMenuDto = Data.define(:title, :url, :icon, :show_on_company, :show_on_location, :show_to_all_locations, :open_mode, :locations, :user_role, :allow_camera, :allow_microphone)
     end
   end
 end

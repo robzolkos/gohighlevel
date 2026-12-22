@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AdCampaignDTO = Data.define(:id, :locale, :name, :publishing_status, :media_type, :audience, :unit_cost, :campaign_type, :ad_campaign_group_id, :ad_campaign_id, :ads, :linked_in_error, :meta)
+      AdCampaignDto = Data.define(:id, :locale, :name, :publishing_status, :media_type, :audience, :unit_cost, :campaign_type, :ad_campaign_group_id, :ad_campaign_id, :ads, :linked_in_error, :meta)
     end
   end
 end

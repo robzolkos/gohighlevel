@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module BrandBoards
-      GetBrandBoardsByLocationSuccessDTO = Data.define(:brand_boards, :total_count)
+      GetBrandBoardsByLocationSuccessDto = Data.define(:brand_boards, :total_count)
     end
   end
 end

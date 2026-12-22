@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudienceCustomAudienceItemDTO = Data.define(:id, :name)
+      AudienceCustomAudienceItemDto = Data.define(:id, :name)
     end
   end
 end

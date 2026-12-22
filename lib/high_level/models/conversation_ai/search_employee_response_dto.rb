@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      SearchEmployeeResponseDTO = Data.define(:agents, :total_count, :count)
+      SearchEmployeeResponseDto = Data.define(:agents, :total_count, :count)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GeoLocationDTO = Data.define(:name, :urn, :facet_urn, :selection_type)
+      GeoLocationDto = Data.define(:name, :urn, :facet_urn, :selection_type)
     end
   end
 end

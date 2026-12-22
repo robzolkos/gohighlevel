@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleAssetsDTO = Data.define(:calls, :sitelinks, :lead_form, :images, :business_logo)
+      GoogleAssetsDto = Data.define(:calls, :sitelinks, :lead_form, :images, :business_logo)
     end
   end
 end

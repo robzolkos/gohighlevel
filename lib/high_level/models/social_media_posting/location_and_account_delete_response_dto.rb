@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      LocationAndAccountDeleteResponseDTO = Data.define(:success, :status_code, :message, :results)
+      LocationAndAccountDeleteResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      UpdateActionResponseDTO = Data.define(:id, :action_type, :name, :action_parameters)
+      UpdateActionResponseDto = Data.define(:id, :action_type, :name, :action_parameters)
     end
   end
 end

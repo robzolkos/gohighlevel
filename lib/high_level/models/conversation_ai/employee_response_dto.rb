@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      EmployeeResponseDTO = Data.define(:id, :name, :business_name, :mode, :channels, :wait_time, :wait_time_unit, :sleep_enabled, :sleep_time, :sleep_time_unit, :actions, :is_primary, :auto_pilot_max_messages, :goal, :personality, :instructions, :knowledge_base_ids, :sleep_on_manual_message, :sleep_on_workflow_message)
+      EmployeeResponseDto = Data.define(:id, :name, :business_name, :mode, :channels, :wait_time, :wait_time_unit, :sleep_enabled, :sleep_time, :sleep_time_unit, :actions, :is_primary, :auto_pilot_max_messages, :goal, :personality, :instructions, :knowledge_base_ids, :sleep_on_manual_message, :sleep_on_workflow_message)
     end
   end
 end

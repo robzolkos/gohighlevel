@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      MultipleChoiceQuestionDetailsDTO = Data.define(:options)
+      MultipleChoiceQuestionDetailsDto = Data.define(:options)
     end
   end
 end

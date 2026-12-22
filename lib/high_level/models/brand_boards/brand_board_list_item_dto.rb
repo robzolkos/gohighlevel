@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module BrandBoards
-      BrandBoardListItemDTO = Data.define(:id, :name, :updated_at, :default, :meta)
+      BrandBoardListItemDto = Data.define(:id, :name, :updated_at, :default, :meta)
     end
   end
 end

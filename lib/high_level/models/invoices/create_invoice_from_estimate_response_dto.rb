@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      CreateInvoiceFromEstimateResponseDTO = Data.define(:estimate, :invoice)
+      CreateInvoiceFromEstimateResponseDto = Data.define(:estimate, :invoice)
     end
   end
 end

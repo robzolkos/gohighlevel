@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      UnprocessableDTO = Data.define(:status_code, :message, :error)
+      UnprocessableDto = Data.define(:status_code, :message, :error)
     end
   end
 end

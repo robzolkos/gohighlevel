@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CreateOfflineUserListJobDTO = Data.define(:location_id, :smart_list_ids, :csv_path, :user_list_id, :is_dynamic)
+      CreateOfflineUserListJobDto = Data.define(:location_id, :smart_list_ids, :csv_path, :user_list_id, :is_dynamic)
     end
   end
 end

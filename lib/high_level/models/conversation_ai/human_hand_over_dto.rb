@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      Data.define(:enabled, :trigger_condition, :examples, :assign_to_user_id, :skip_assign_to_user, :create_task, :reactivate_enabled, :sleep_time_unit, :sleep_time, :final_message, :tags, :handover_type)
+      HumanHandOverDto = Data.define(:enabled, :trigger_condition, :examples, :assign_to_user_id, :skip_assign_to_user, :create_task, :reactivate_enabled, :sleep_time_unit, :sleep_time, :final_message, :tags, :handover_type)
     end
   end
 end

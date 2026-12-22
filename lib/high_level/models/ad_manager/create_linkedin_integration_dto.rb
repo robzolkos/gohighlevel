@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CreateLinkedinIntegrationDTO = Data.define(:location_id, :ad_account_id, :ad_account_name, :currency_code, :organization_id)
+      CreateLinkedinIntegrationDto = Data.define(:location_id, :ad_account_id, :ad_account_name, :currency_code, :organization_id)
     end
   end
 end

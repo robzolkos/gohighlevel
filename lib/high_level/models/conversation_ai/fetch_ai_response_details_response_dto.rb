@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      FetchAIResponseDetailsResponseDTO = Data.define(:prompt, :intent, :response_message, :faqs, :website, :agent_id, :input, :action_logs, :history, :mode)
+      FetchAiResponseDetailsResponseDto = Data.define(:prompt, :intent, :response_message, :faqs, :website, :agent_id, :input, :action_logs, :history, :mode)
     end
   end
 end

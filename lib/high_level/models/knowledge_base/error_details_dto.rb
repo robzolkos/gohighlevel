@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      ErrorDetailsDTO = Data.define(:stack, :response, :status, :options, :message, :name)
+      ErrorDetailsDto = Data.define(:stack, :response, :status, :options, :message, :name)
     end
   end
 end

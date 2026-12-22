@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      RuleBasedUserListDTO = Data.define(:prepopulation_status, :flexible_rule_user_list)
+      RuleBasedUserListDto = Data.define(:prepopulation_status, :flexible_rule_user_list)
     end
   end
 end

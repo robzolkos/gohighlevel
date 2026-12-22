@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Proposals
-      TemplateListPaginationResponseDTO = Data.define(:data, :total, :trace_id)
+      TemplateListPaginationResponseDto = Data.define(:data, :total, :trace_id)
     end
   end
 end

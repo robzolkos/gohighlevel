@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Proposals
-      CCRecipientItem = Data.define(:email, :id, :image_url, :contact_name, :first_name, :last_name)
+      CcRecipientItem = Data.define(:email, :id, :image_url, :contact_name, :first_name, :last_name)
     end
   end
 end

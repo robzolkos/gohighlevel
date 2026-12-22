@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Associations
-      DeleteAssociationsResponseDTO = Data.define(:deleted, :id, :message)
+      DeleteAssociationsResponseDto = Data.define(:deleted, :id, :message)
     end
   end
 end

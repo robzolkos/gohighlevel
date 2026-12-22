@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LeadFormAssetPayloadDTO = Data.define(:resource_name, :headline, :description, :business_name, :privacy_policy_url, :fields, :call_to_action_type, :call_to_action_description, :background_image_asset, :desired_intent, :custom_question_fields, :post_submit_headline, :post_submit_description, :post_submit_call_to_action_type, :final_urls)
+      LeadFormAssetPayloadDto = Data.define(:resource_name, :headline, :description, :business_name, :privacy_policy_url, :fields, :call_to_action_type, :call_to_action_description, :background_image_asset, :desired_intent, :custom_question_fields, :post_submit_headline, :post_submit_description, :post_submit_call_to_action_type, :final_urls)
     end
   end
 end

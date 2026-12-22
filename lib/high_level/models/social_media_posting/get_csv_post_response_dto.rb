@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetCsvPostResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetCsvPostResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

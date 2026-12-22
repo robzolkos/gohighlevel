@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Marketplace
-      GetInstallerDetailsResponseDTO = Data.define(:installation_details)
+      GetInstallerDetailsResponseDto = Data.define(:installation_details)
     end
   end
 end

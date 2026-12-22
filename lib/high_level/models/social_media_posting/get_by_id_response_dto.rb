@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetByIdResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetByIdResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomMenus
-      GetSingleCustomMenusSuccessfulResponseDTO = Data.define(:custom_menu)
+      GetSingleCustomMenusSuccessfulResponseDto = Data.define(:custom_menu)
     end
   end
 end

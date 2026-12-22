@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      ListFaqsResponseDTO = Data.define(:count, :faqs, :last_faq_id, :has_more)
+      ListFaqsResponseDto = Data.define(:count, :faqs, :last_faq_id, :has_more)
     end
   end
 end

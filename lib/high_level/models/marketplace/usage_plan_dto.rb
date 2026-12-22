@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Marketplace
-      UsagePlanDTO = Data.define(:product_type, :product_name, :usage_unit, :meter_id, :meter_name, :fixed_price_per_unit, :price_type, :min_price_per_unit, :max_price_per_unit, :execution_limit_per_cycle)
+      UsagePlanDto = Data.define(:product_type, :product_name, :usage_unit, :meter_id, :meter_name, :fixed_price_per_unit, :price_type, :min_price_per_unit, :max_price_per_unit, :execution_limit_per_cycle)
     end
   end
 end

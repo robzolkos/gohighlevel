@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      SendPostCallNotificationDTO = Data.define(:admins, :all_users, :contact_assigned_user, :specific_users, :custom_emails)
+      SendPostCallNotificationDto = Data.define(:admins, :all_users, :contact_assigned_user, :specific_users, :custom_emails)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      CalendarsGetSuccessfulResponseDTO = Data.define(:calendars)
+      CalendarsGetSuccessfulResponseDto = Data.define(:calendars)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      AttachLinkedinAccountDTO = Data.define(:type, :origin_id, :name, :avatar, :urn, :company_id)
+      AttachLinkedinAccountDto = Data.define(:type, :origin_id, :name, :avatar, :urn, :company_id)
     end
   end
 end

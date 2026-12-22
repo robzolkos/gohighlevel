@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LocalizedStringDTO = Data.define(:localized)
+      LocalizedStringDto = Data.define(:localized)
     end
   end
 end

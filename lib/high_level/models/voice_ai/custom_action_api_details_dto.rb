@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      CustomActionApiDetailsDTO = Data.define(:url, :method, :authentication_required, :authentication_value, :headers, :parameters)
+      CustomActionApiDetailsDto = Data.define(:url, :method, :authentication_required, :authentication_value, :headers, :parameters)
     end
   end
 end

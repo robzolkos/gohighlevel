@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      Data.define(:enabled, :scenario_id, :followup_sequence, :followup_settings)
+      AdvancedFollowupDto = Data.define(:enabled, :scenario_id, :followup_sequence, :followup_settings)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      GetAllKnowledgeBasesPaginatedDataDTO = Data.define(:knowledge_bases, :active_count, :has_more, :last_knowledge_base_id)
+      GetAllKnowledgeBasesPaginatedDataDto = Data.define(:knowledge_bases, :active_count, :has_more, :last_knowledge_base_id)
     end
   end
 end

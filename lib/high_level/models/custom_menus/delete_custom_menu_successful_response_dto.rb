@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomMenus
-      DeleteCustomMenuSuccessfulResponseDTO = Data.define(:success, :message, :deleted_menu_id, :deleted_at)
+      DeleteCustomMenuSuccessfulResponseDto = Data.define(:success, :message, :deleted_menu_id, :deleted_at)
     end
   end
 end

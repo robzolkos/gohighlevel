@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CreateIntegrationDTO = Data.define(:location_id, :page_id, :ad_account_id)
+      CreateIntegrationDto = Data.define(:location_id, :page_id, :ad_account_id)
     end
   end
 end

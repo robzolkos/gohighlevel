@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertConversionDTO = Data.define(:location_id, :conversion_id, :name, :type, :category, :value_settings, :counting_type, :attribution_model, :click_through_window)
+      UpsertConversionDto = Data.define(:location_id, :conversion_id, :name, :type, :category, :value_settings, :counting_type, :attribution_model, :click_through_window)
     end
   end
 end

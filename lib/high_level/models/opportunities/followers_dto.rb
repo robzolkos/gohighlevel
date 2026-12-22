@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Opportunities
-      FollowersDTO = Data.define(:followers)
+      FollowersDto = Data.define(:followers)
     end
   end
 end

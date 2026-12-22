@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      GroupUpdateDTO = Data.define(:name, :description, :slug)
+      GroupUpdateDto = Data.define(:name, :description, :slug)
     end
   end
 end

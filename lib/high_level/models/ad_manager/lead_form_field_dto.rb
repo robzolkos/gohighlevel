@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LeadFormFieldDTO = Data.define(:input_type, :single_choice_answers)
+      LeadFormFieldDto = Data.define(:input_type, :single_choice_answers)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Contacts
-      Data.define(:id, :key, :field_value)
+      CustomFieldsInputObjectSchema = Data.define(:id, :key, :field_value)
     end
   end
 end

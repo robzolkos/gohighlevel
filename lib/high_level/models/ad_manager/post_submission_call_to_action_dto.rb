@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      PostSubmissionCallToActionDTO = Data.define(:call_to_action_target, :call_to_action_label)
+      PostSubmissionCallToActionDto = Data.define(:call_to_action_target, :call_to_action_label)
     end
   end
 end

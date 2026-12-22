@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpdateCustomAudienceDTO = Data.define(:location_id, :contact_id, :fb_ad_account_id)
+      UpdateCustomAudienceDto = Data.define(:location_id, :contact_id, :fb_ad_account_id)
     end
   end
 end

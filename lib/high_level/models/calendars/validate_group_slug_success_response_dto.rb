@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      ValidateGroupSlugSuccessResponseDTO = Data.define(:available)
+      ValidateGroupSlugSuccessResponseDto = Data.define(:available)
     end
   end
 end

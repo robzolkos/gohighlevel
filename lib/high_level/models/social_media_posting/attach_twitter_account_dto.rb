@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      AttachTwitterAccountDTO = Data.define(:origin_id, :name, :username, :avatar, :protected, :verified, :company_id)
+      AttachTwitterAccountDto = Data.define(:origin_id, :name, :username, :avatar, :protected, :verified, :company_id)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      Data.define(:transfer_bot_type, :transfer_to_bot, :enabled, :transfer_bot_trigger_condition, :transfer_bot_examples)
+      TransferBotDto = Data.define(:transfer_bot_type, :transfer_to_bot, :enabled, :transfer_bot_trigger_condition, :transfer_bot_examples)
     end
   end
 end

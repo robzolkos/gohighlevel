@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudiencePlacementsDTO = Data.define(:facebook, :instagram, :messenger)
+      AudiencePlacementsDto = Data.define(:facebook, :instagram, :messenger)
     end
   end
 end

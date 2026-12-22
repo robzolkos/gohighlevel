@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      KeywordSuggestionDTO = Data.define(:url, :language_code, :locations, :keywords)
+      KeywordSuggestionDto = Data.define(:url, :language_code, :locations, :keywords)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      AgentWorkingHoursDTO = Data.define(:day_of_the_week, :intervals)
+      AgentWorkingHoursDto = Data.define(:day_of_the_week, :intervals)
     end
   end
 end

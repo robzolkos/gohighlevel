@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      FbUpdateAudienceBodyDTO = Data.define(:location_id, :name, :description)
+      FbUpdateAudienceBodyDto = Data.define(:location_id, :name, :description)
     end
   end
 end

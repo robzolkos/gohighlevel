@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      Data.define(:data, :success)
+      UpdateActionResponseDto = Data.define(:data, :success)
     end
   end
 end

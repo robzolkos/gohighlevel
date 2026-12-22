@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      MemberDTO = Data.define(:member_type, :keyword, :url, :app)
+      MemberDto = Data.define(:member_type, :keyword, :url, :app)
     end
   end
 end

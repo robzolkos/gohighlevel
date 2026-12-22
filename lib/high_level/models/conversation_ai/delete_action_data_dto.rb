@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      DeleteActionDataDTO = Data.define(:id)
+      DeleteActionDataDto = Data.define(:id)
     end
   end
 end

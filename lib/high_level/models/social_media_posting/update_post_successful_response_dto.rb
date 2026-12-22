@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      UpdatePostSuccessfulResponseDTO = Data.define(:success, :status_code, :message)
+      UpdatePostSuccessfulResponseDto = Data.define(:success, :status_code, :message)
     end
   end
 end

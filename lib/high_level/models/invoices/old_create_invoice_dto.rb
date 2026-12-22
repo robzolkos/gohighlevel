@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      OldCreateInvoiceDTO = Data.define
+      OldCreateInvoiceDto = Data.define
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Snapshots
-      CreateSnapshotShareLinkSuccessfulResponseDTO = Data.define(:id, :share_link)
+      CreateSnapshotShareLinkSuccessfulResponseDto = Data.define(:id, :share_link)
     end
   end
 end

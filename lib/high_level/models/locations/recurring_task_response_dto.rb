@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      RecurringTaskResponseDTO = Data.define(:id, :title, :description, :location_id, :updated_at, :created_at, :rrule_options, :total_occurrence, :deleted, :assigned_to, :contact_id)
+      RecurringTaskResponseDto = Data.define(:id, :title, :description, :location_id, :updated_at, :created_at, :rrule_options, :total_occurrence, :deleted, :assigned_to, :contact_id)
     end
   end
 end

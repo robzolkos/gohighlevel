@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      ListEstimatesResponseDTO = Data.define(:estimates, :total, :trace_id)
+      ListEstimatesResponseDto = Data.define(:estimates, :total, :trace_id)
     end
   end
 end
