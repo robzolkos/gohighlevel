@@ -166,7 +166,7 @@ module HighLevel
       # Update Contacts Tags
       #
       # Allows you to update tags to multiple contacts at once, you can add or remove tags from the contacts
-      def create_association(body:, **_opts)
+      def create_association(type:, body:, **_opts)
         request(
           method: :post,
           path: "/contacts/bulk/tags/update/#{type}",

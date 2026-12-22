@@ -208,7 +208,8 @@ module HighLevel
           method: :post,
           path: "/locations/#{location_id}/customFields/upload",
           security: ["bearer"],
-          body: body
+          body: body,
+          multipart: true
         )
       end
 
@@ -262,7 +263,7 @@ module HighLevel
       # Fetch Timezones
       #
       # Fetch the available timezones
-      def get_timezones(**_opts)
+      def get_timezones(location_id:, **_opts)
         request(
           method: :get,
           path: "/locations/#{location_id}/timezones",

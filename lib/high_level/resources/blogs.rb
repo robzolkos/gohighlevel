@@ -21,7 +21,7 @@ module HighLevel
       # Update Blog Post
       #
       # The "Update Blog Post" API allows you update blog post for any given blog site. Please use blogs/post-update.write
-      def update_blog_post(body:, **_opts)
+      def update_blog_post(post_id:, body:, **_opts)
         request(
           method: :put,
           path: "/blogs/posts/#{post_id}",

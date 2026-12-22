@@ -115,7 +115,7 @@ module HighLevel
       end
 
       # Get email by Id
-      def get_email_by_id(**_opts)
+      def get_email_by_id(id:, **_opts)
         request(
           method: :get,
           path: "/conversations/messages/email/#{id}",
@@ -149,7 +149,7 @@ module HighLevel
       # Get message by message id
       #
       # Get message by message id.
-      def get_message(**_opts)
+      def get_message(id:, **_opts)
         request(
           method: :get,
           path: "/conversations/messages/#{id}",
@@ -236,7 +236,8 @@ module HighLevel
           method: :post,
           path: "/conversations/messages/upload",
           security: ["bearer"],
-          body: body
+          body: body,
+          multipart: true
         )
       end
 

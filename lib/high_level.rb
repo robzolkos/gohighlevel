@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "faraday"
+require "faraday/multipart"
 require "zeitwerk"
 
 # Ruby SDK for the HighLevel (GoHighLevel) API. Start with

@@ -83,8 +83,10 @@ class Generator
 
   def build_operation(verb, path, op)
     params = op["parameters"] || []
-    path_params = params.select { |p| p["in"] == "path" }
-    path_names = path_params.to_set { |p| p["name"] }
+    # Some specs leave path parameters undeclared, so the path template has
+    # the final say on which ones a method needs.
+    declared = params.select { |p| p["in"] == "path" }.map { |p| p["name"] }
+    path_names = declared | path.scan(/\{(\w+)\}/).flatten
     query_params = params.select { |p| p["in"] == "query" && !path_names.include?(p["name"]) }
     header_params = params.select do |p|
       p["in"] == "header" && !SKIP_HEADER_PARAMS.include?(p["name"]) && !path_names.include?(p["name"])
@@ -96,12 +98,17 @@ class Generator
       description: op["description"],
       verb: verb.to_sym,
       path: path,
-      path_params: path_params,
+      path_params: path_names.map { |name| { "name" => name } },
       query_params: query_params,
       header_params: header_params,
       body_required: !op["requestBody"].nil?,
+      multipart: multipart?(op),
       security: (op["security"] || []).flat_map(&:keys).uniq
     }
+  end
+
+  def multipart?(op)
+    op.dig("requestBody", "content")&.keys == ["multipart/form-data"]
   end
 
   def render_resource(operations)
@@ -161,6 +168,7 @@ class Generator
       lines << "  headers: { #{header_pairs.join(", ")} }.compact,"
     end
     lines << "  body: body," if op[:body_required]
+    lines << "  multipart: true," if op[:multipart]
     lines << ")"
     lines
   end

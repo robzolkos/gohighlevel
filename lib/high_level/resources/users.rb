@@ -38,7 +38,7 @@ module HighLevel
       end
 
       # Update User
-      def update_user(body:, **_opts)
+      def update_user(user_id:, body:, **_opts)
         request(
           method: :put,
           path: "/users/#{user_id}",
@@ -48,7 +48,7 @@ module HighLevel
       end
 
       # Delete User
-      def delete_user(**_opts)
+      def delete_user(user_id:, **_opts)
         request(
           method: :delete,
           path: "/users/#{user_id}",

@@ -26,7 +26,8 @@ module HighLevel
           method: :post,
           path: "/medias/upload-file",
           security: ["Location-Access"],
-          body: body
+          body: body,
+          multipart: true
         )
       end
 

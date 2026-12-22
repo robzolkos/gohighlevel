@@ -229,7 +229,7 @@ module HighLevel
       end
 
       # Update Note
-      def update_appointment_note(appointment_id:, body:, **_opts)
+      def update_appointment_note(appointment_id:, note_id:, body:, **_opts)
         request(
           method: :put,
           path: "/calendars/appointments/#{appointment_id}/notes/#{note_id}",
@@ -239,7 +239,7 @@ module HighLevel
       end
 
       # Delete Note
-      def delete_appointment_note(appointment_id:, **_opts)
+      def delete_appointment_note(appointment_id:, note_id:, **_opts)
         request(
           method: :delete,
           path: "/calendars/appointments/#{appointment_id}/notes/#{note_id}",
