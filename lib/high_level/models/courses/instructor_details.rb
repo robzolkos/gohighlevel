@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# GENERATED FROM vendor/openapi/apps/courses.json @ 192cd68b065a7423c543d82721eb8644cdc883c7
+# GENERATED FROM vendor/openapi/apps/courses.json @ 0af86a4cbd48c66a4071c7e509d1079f9f10ed17
 # DO NOT EDIT — regenerate via bin/generate.
 
 module HighLevel

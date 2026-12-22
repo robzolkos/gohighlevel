@@ -6,15 +6,14 @@ module HighLevel
   # Models are skipped by eager_load, so nothing else notices when a
   # generated file defines the wrong constant or fails to evaluate.
   class ModelsAutoloadTest < Minitest::Test
-    MODELS_DIR = File.expand_path("../../../lib/high_level/models", __dir__)
+    LIB_DIR = File.expand_path("../../../lib/high_level", __dir__)
 
     def test_every_generated_model_autoloads
-      files = Dir.glob("#{MODELS_DIR}/*/*.rb")
-      refute_empty files
+      assert_models_autoload Models, "#{LIB_DIR}/models"
+    end
 
-      failures = files.filter_map { |file| load_failure(file) }
-
-      assert_empty failures, "#{failures.size} of #{files.size} models failed to load"
+    def test_every_generated_v3_model_autoloads
+      assert_models_autoload V3::Models, "#{LIB_DIR}/v3/models"
     end
 
     def test_lowercase_schema_names_become_constants
@@ -31,9 +30,18 @@ module HighLevel
 
     private
 
-    def load_failure(file)
-      app, model = file.delete_prefix("#{MODELS_DIR}/").delete_suffix(".rb").split("/").map { |part| camelize(part) }
-      constant = Models.const_get(app).const_get(model)
+    def assert_models_autoload(namespace, dir)
+      files = Dir.glob("#{dir}/*/*.rb")
+      refute_empty files
+
+      failures = files.filter_map { |file| load_failure(namespace, file.delete_prefix("#{dir}/")) }
+
+      assert_empty failures, "#{failures.size} of #{files.size} models failed to load"
+    end
+
+    def load_failure(namespace, file)
+      app, model = file.delete_suffix(".rb").split("/").map { |part| camelize(part) }
+      constant = namespace.const_get(app).const_get(model)
       "#{app}::#{model} is not a Data class" unless constant < Data
     rescue NameError, ArgumentError, SyntaxError => e
       "#{app}::#{model}: #{e.message}"

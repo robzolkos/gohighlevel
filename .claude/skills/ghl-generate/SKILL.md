@@ -36,6 +36,8 @@ For each `vendor/openapi/apps/<app>.json`:
 | `lib/high_level/resources/<app>.rb` | `HighLevel::Resources::<Pascal> < Resources::Base` — one snake_case method per operation. |
 | `lib/high_level/models/<app>/<schema_snake>.rb` | `HighLevel::Models::<Pascal>::<Schema> = Data.define(...)` — one file per schema with object-shape. |
 
+Specs in `vendor/openapi/apps/v3/<app>-v3.json` produce the same files under `lib/high_level/v3/`, in the `HighLevel::V3` namespace. An app name on the command line regenerates both versions.
+
 Every emitted file carries the header:
 
 ```
@@ -48,7 +50,7 @@ Every emitted file carries the header:
 - `operationId` (kebab-case) → method name (snake_case). `search-contacts-advanced` → `search_contacts_advanced`.
 - Path parameters (`{contactId}`) → required kwargs (`contact_id:`) + Ruby interpolation in the path string (`"/contacts/#{contact_id}"`).
 - Query parameters → optional kwargs (default `nil`), gathered into a `.compact`-ed `params:` hash with original (camelCase) keys.
-- Header parameters → optional kwargs, gathered into a `headers:` hash with original key casing. `Version` is skipped (the Authentication middleware injects it).
+- Header parameters → optional kwargs, gathered into a `headers:` hash with original key casing. `Version` is not an argument: v3 methods pass the version from their spec as `version:`, and the Authentication middleware fills it in otherwise.
 - `requestBody` present → required `body:` kwarg.
 - `security` declarations → string array passed to `Resources::Base#request(security:)`, which the Authentication middleware reads via the request's `:high_level_security` context.
 - `**_opts` catch-all on every method so callers can forward Faraday options without the resource layer rejecting them.

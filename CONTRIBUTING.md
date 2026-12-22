@@ -3,7 +3,8 @@
 ## Working with the vendored OpenAPI spec
 
 The Ruby resource layer (`lib/high_level/resources/` and
-`lib/high_level/models/`) is generated from the official HighLevel
+`lib/high_level/models/`, plus the same directories under
+`lib/high_level/v3/` for the specs in `apps/v3/`) is generated from the official HighLevel
 OpenAPI spec at
 [`GoHighLevel/highlevel-api-docs`](https://github.com/GoHighLevel/highlevel-api-docs).
 That repo is **pinned to a SHA** in `script/fetch_specs.rb` and fetched
@@ -35,8 +36,8 @@ Re-running with the same SHA is a no-op (no file writes).
    ```
 5. Run the full suite — `bundle exec rake`.
 6. Commit `script/fetch_specs.rb` + `vendor/openapi/VERSION` + any
-   regenerated `lib/high_level/resources/**` and
-   `lib/high_level/models/**` changes in one commit. The diff against
+   regenerated `lib/high_level/**/resources/**` and
+   `lib/high_level/**/models/**` changes in one commit. The diff against
    master is the reviewable contract.
 
 ### Drift check

@@ -17,9 +17,11 @@ module HighLevel
       end
 
       def test_every_method_sends_a_request
-        failures = each_method.filter_map { |resource, name| failure_for(resource.method(name)) }
+        assert_methods_send_requests @client, RESOURCE_REGISTRY
+      end
 
-        assert_empty failures
+      def test_every_v3_method_sends_a_request
+        assert_methods_send_requests @client.v3, V3::RESOURCE_REGISTRY
       end
 
       def test_undeclared_path_parameters_are_required_arguments
@@ -31,11 +33,13 @@ module HighLevel
 
       private
 
-      def each_method
-        RESOURCE_REGISTRY.keys.flat_map do |app|
-          resource = @client.public_send(app)
-          resource.class.public_instance_methods(false).map { |name| [resource, name] }
+      def assert_methods_send_requests(client, registry)
+        methods = registry.keys.flat_map do |app|
+          resource = client.public_send(app)
+          resource.class.public_instance_methods(false).map { |name| resource.method(name) }
         end
+
+        assert_empty(methods.filter_map { |method| failure_for(method) })
       end
 
       def failure_for(method)
