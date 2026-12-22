@@ -2,15 +2,15 @@
 
 require "simplecov"
 SimpleCov.start do
-  add_filter "/test/"
+  skip "/test/"
 
   # Generated code is mechanically derived from the OpenAPI spec — it's
   # exercised by the generator's template tests plus the resource
   # smoke/introspection tests, but it shouldn't dilute the coverage
   # number for hand-written code. (Resources::Base is hand-written.)
-  add_filter "/lib/high_level/models/"
-  add_filter "/lib/high_level/resource_registry.rb"
-  add_filter do |src|
+  skip "/lib/high_level/models/"
+  skip "/lib/high_level/resource_registry.rb"
+  skip do |src|
     src.filename.include?("/lib/high_level/resources/") &&
       !src.filename.end_with?("/base.rb")
   end
