@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudienceDTO = Data.define(:geo_locations, :target_audience)
+      AudienceDto = Data.define(:geo_locations, :target_audience)
     end
   end
 end

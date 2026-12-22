@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      CSVImportSchema = Data.define(:id, :location_id, :file_name, :account_ids, :file, :status, :count, :created_by, :trace_id, :origin_id, :approver, :created_at)
+      CsvImportSchema = Data.define(:id, :location_id, :file_name, :account_ids, :file, :status, :count, :created_by, :trace_id, :origin_id, :approver, :created_at)
     end
   end
 end

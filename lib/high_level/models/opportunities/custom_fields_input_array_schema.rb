@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Opportunities
-      Data.define(:id, :key, :field_value)
+      CustomFieldsInputArraySchema = Data.define(:id, :key, :field_value)
     end
   end
 end

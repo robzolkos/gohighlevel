@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      SearchRecordResponseDTO = Data.define(:records, :total)
+      SearchRecordResponseDto = Data.define(:records, :total)
     end
   end
 end

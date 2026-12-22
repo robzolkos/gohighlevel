@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      ScheduleIntervalDTO = Data.define(:from, :to)
+      ScheduleIntervalDto = Data.define(:from, :to)
     end
   end
 end

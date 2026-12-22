@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      CustomObjectResponseDTO = Data.define(:object)
+      CustomObjectResponseDto = Data.define(:object)
     end
   end
 end

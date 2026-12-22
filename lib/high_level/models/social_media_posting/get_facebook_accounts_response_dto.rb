@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetFacebookAccountsResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetFacebookAccountsResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

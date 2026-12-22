@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      SitelinkAssetPayloadDTO = Data.define(:resource_name, :link_text, :final_urls, :description1, :description2, :start_date, :end_date, :ad_schedule_targets)
+      SitelinkAssetPayloadDto = Data.define(:resource_name, :link_text, :final_urls, :description1, :description2, :start_date, :end_date, :ad_schedule_targets)
     end
   end
 end

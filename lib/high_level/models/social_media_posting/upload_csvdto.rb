@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      UploadCSVDTO = Data.define(:file)
+      UploadCsvdto = Data.define(:file)
     end
   end
 end

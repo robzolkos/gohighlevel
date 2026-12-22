@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Contacts
-      UpdateTagsDTO = Data.define(:contacts, :tags, :location_id, :remove_all_tags)
+      UpdateTagsDto = Data.define(:contacts, :tags, :location_id, :remove_all_tags)
     end
   end
 end

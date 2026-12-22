@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GeoLatLngDTO = Data.define(:lat, :lng)
+      GeoLatLngDto = Data.define(:lat, :lng)
     end
   end
 end

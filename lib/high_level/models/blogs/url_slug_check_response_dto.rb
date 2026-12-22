@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      UrlSlugCheckResponseDTO = Data.define(:exists)
+      UrlSlugCheckResponseDto = Data.define(:exists)
     end
   end
 end

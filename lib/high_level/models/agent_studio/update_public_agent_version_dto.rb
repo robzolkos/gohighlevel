@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      UpdatePublicAgentVersionDTO = Data.define(:location_id, :version_name, :description, :nodes, :edges, :global_variables, :input_variables, :runtime_variables, :global_config, :user_id, :user_name)
+      UpdatePublicAgentVersionDto = Data.define(:location_id, :version_name, :description, :nodes, :edges, :global_variables, :input_variables, :runtime_variables, :global_config, :user_id, :user_name)
     end
   end
 end

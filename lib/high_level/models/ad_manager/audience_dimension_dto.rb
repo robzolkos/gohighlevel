@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudienceDimensionDTO = Data.define(:is_age_unknown, :age_ranges, :genders, :parental_statuses, :audience_segments)
+      AudienceDimensionDto = Data.define(:is_age_unknown, :age_ranges, :genders, :parental_statuses, :audience_segments)
     end
   end
 end

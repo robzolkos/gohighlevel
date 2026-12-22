@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      TranslationDTO = Data.define(:enabled, :language)
+      TranslationDto = Data.define(:enabled, :language)
     end
   end
 end

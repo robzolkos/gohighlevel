@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      CustomObjectByIdResponseDTO = Data.define(:object, :cache, :fields)
+      CustomObjectByIdResponseDto = Data.define(:object, :cache, :fields)
     end
   end
 end

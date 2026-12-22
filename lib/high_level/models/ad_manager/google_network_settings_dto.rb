@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleNetworkSettingsDTO = Data.define(:target_search_network, :target_content_network)
+      GoogleNetworkSettingsDto = Data.define(:target_search_network, :target_content_network)
     end
   end
 end

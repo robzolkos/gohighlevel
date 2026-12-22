@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SaasApi
-      UnauthorizedDTO = Data.define(:status_code, :message, :error)
+      UnauthorizedDto = Data.define(:status_code, :message, :error)
     end
   end
 end

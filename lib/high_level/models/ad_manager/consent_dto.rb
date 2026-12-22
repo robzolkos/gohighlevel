@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      ConsentDTO = Data.define(:check_required, :id, :consent)
+      ConsentDto = Data.define(:check_required, :id, :consent)
     end
   end
 end

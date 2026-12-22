@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      GetAgentsResponseDTO = Data.define(:total, :page, :page_size, :agents)
+      GetAgentsResponseDto = Data.define(:total, :page, :page_size, :agents)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Snapshots
-      CreateSnapshotShareLinkRequestDTO = Data.define(:snapshot_id, :share_type, :relationship_number, :share_location_id)
+      CreateSnapshotShareLinkRequestDto = Data.define(:snapshot_id, :share_type, :relationship_number, :share_location_id)
     end
   end
 end

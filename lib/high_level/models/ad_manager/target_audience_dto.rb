@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      TargetAudienceDTO = Data.define(:include, :exclude)
+      TargetAudienceDto = Data.define(:include, :exclude)
     end
   end
 end

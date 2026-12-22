@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LinkedInMediaDTO = Data.define(:type, :src, :frames, :selected_poster, :thumbnail_url, :name, :headline, :destination_url, :file_size_bytes)
+      LinkedInMediaDto = Data.define(:type, :src, :frames, :selected_poster, :thumbnail_url, :name, :headline, :destination_url, :file_size_bytes)
     end
   end
 end

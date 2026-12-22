@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomFields
-      UpdateCustomFieldsDTO = Data.define(:location_id, :name, :description, :placeholder, :show_in_forms, :options, :accepted_formats, :max_file_limit)
+      UpdateCustomFieldsDto = Data.define(:location_id, :name, :description, :placeholder, :show_in_forms, :options, :accepted_formats, :max_file_limit)
     end
   end
 end

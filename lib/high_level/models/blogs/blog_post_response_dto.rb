@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      BlogPostResponseDTO = Data.define(:categories, :tags, :archived, :id, :title, :description, :image_url, :status, :image_alt_text, :url_slug, :canonical_link, :author, :published_at, :updated_at)
+      BlogPostResponseDto = Data.define(:categories, :tags, :archived, :id, :title, :description, :image_url, :status, :image_alt_text, :url_slug, :canonical_link, :author, :published_at, :updated_at)
     end
   end
 end

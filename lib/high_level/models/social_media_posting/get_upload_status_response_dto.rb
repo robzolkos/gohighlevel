@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetUploadStatusResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetUploadStatusResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

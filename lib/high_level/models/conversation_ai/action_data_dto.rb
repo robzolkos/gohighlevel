@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      ActionDataDTO = Data.define(:id, :name, :type, :agent_id, :details)
+      ActionDataDto = Data.define(:id, :name, :type, :agent_id, :details)
     end
   end
 end

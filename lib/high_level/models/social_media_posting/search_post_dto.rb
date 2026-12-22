@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      SearchPostDTO = Data.define(:type, :accounts, :skip, :limit, :from_date, :to_date, :include_users, :post_type)
+      SearchPostDto = Data.define(:type, :accounts, :skip, :limit, :from_date, :to_date, :include_users, :post_type)
     end
   end
 end

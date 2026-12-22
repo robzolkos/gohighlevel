@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Snapshots
-      GetLatestSnapshotPushStatusSuccessfulResponseDTO = Data.define(:data)
+      GetLatestSnapshotPushStatusSuccessfulResponseDto = Data.define(:data)
     end
   end
 end

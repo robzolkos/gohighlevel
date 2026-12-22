@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      UpdatePublicAgentResponseDTO = Data.define(:success, :message, :data)
+      UpdatePublicAgentResponseDto = Data.define(:success, :message, :data)
     end
   end
 end

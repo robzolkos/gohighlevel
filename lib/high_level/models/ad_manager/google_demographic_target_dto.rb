@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleDemographicTargetDTO = Data.define(:enum, :negative)
+      GoogleDemographicTargetDto = Data.define(:enum, :negative)
     end
   end
 end

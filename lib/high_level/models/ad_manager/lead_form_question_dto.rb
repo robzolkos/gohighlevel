@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LeadFormQuestionDTO = Data.define(:question, :name, :question_details, :predefined_field)
+      LeadFormQuestionDto = Data.define(:question, :name, :question_details, :predefined_field)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudienceLocaleDTO = Data.define(:name, :key)
+      AudienceLocaleDto = Data.define(:name, :key)
     end
   end
 end

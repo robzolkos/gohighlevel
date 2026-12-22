@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      SponsoredAccountOwnerDTO = Data.define(:sponsored_account)
+      SponsoredAccountOwnerDto = Data.define(:sponsored_account)
     end
   end
 end

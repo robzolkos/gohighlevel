@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertSegmentDTO = Data.define(:name, :description, :members, :status, :type, :id, :membership_status, :rule_based_user_list, :membership_life_span, :seed_user_list_ids, :country_codes, :expansion_level)
+      UpsertSegmentDto = Data.define(:name, :description, :members, :status, :type, :id, :membership_status, :rule_based_user_list, :membership_life_span, :seed_user_list_ids, :country_codes, :expansion_level)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      RecordResponseDTO = Data.define(:id, :owner, :followers, :properties, :created_at, :updated_at, :location_id, :object_id, :object_key, :created_by, :last_updated_by, :search_after)
+      RecordResponseDto = Data.define(:id, :owner, :followers, :properties, :created_at, :updated_at, :location_id, :object_id, :object_key, :created_by, :last_updated_by, :search_after)
     end
   end
 end

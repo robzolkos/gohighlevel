@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      DeleteWebsiteUrlRequestDTO = Data.define(:knowledge_base_id, :location_id, :url_ids)
+      DeleteWebsiteUrlRequestDto = Data.define(:knowledge_base_id, :location_id, :url_ids)
     end
   end
 end

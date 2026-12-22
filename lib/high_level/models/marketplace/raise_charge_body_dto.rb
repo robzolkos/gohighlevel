@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Marketplace
-      RaiseChargeBodyDTO = Data.define(:app_id, :meter_id, :event_id, :user_id, :location_id, :company_id, :description, :price, :units, :event_time)
+      RaiseChargeBodyDto = Data.define(:app_id, :meter_id, :event_id, :user_id, :location_id, :company_id, :description, :price, :units, :event_time)
     end
   end
 end

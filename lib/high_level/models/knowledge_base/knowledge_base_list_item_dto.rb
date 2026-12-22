@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      KnowledgeBaseListItemDTO = Data.define(:id, :name, :created_at)
+      KnowledgeBaseListItemDto = Data.define(:id, :name, :created_at)
     end
   end
 end

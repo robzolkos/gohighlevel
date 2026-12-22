@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      UpdateFaqBodyDTO = Data.define(:question, :answer)
+      UpdateFaqBodyDto = Data.define(:question, :answer)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LeadFormContentDTO = Data.define(:questions, :description, :headline, :post_submission_info, :legal_info)
+      LeadFormContentDto = Data.define(:questions, :description, :headline, :post_submission_info, :legal_info)
     end
   end
 end

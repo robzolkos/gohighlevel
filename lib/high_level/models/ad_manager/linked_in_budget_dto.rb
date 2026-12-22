@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LinkedInBudgetDTO = Data.define(:budget_type, :amount, :schedule_start_date, :schedule_end_date)
+      LinkedInBudgetDto = Data.define(:budget_type, :amount, :schedule_start_date, :schedule_end_date)
     end
   end
 end

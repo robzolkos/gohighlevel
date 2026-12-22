@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetTwitterAccountsResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetTwitterAccountsResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

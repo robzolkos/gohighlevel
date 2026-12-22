@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      Data.define(:workflow_ids, :trigger_condition, :trigger_message)
+      TriggerWorkflowDto = Data.define(:workflow_ids, :trigger_condition, :trigger_message)
     end
   end
 end

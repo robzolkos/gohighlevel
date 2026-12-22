@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GeoViewportDTO = Data.define(:northeast, :southwest)
+      GeoViewportDto = Data.define(:northeast, :southwest)
     end
   end
 end

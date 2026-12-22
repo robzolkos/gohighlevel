@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      CallLogDTO = Data.define(:id, :contact_id, :agent_id, :is_agent_deleted, :from_number, :created_at, :duration, :trial_call, :executed_call_actions, :summary, :transcript, :translation, :extracted_data, :message_id)
+      CallLogDto = Data.define(:id, :contact_id, :agent_id, :is_agent_deleted, :from_number, :created_at, :duration, :trial_call, :executed_call_actions, :summary, :transcript, :translation, :extracted_data, :message_id)
     end
   end
 end

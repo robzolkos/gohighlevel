@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      CrawledUrlDTO = Data.define(:id, :url, :title, :status, :location_id, :knowledge_base_id, :content, :content_edited_by_user, :updated_at)
+      CrawledUrlDto = Data.define(:id, :url, :title, :status, :location_id, :knowledge_base_id, :content, :content_edited_by_user, :updated_at)
     end
   end
 end

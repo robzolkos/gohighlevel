@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      RuleDTO = Data.define(:rule_item_groups)
+      RuleDto = Data.define(:rule_item_groups)
     end
   end
 end

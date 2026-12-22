@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleAssetImageDTO = Data.define(:url, :resource_name, :name, :error)
+      GoogleAssetImageDto = Data.define(:url, :resource_name, :name, :error)
     end
   end
 end

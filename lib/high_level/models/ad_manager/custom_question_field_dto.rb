@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CustomQuestionFieldDTO = Data.define(:custom_question_text, :single_choice_answers)
+      CustomQuestionFieldDto = Data.define(:custom_question_text, :single_choice_answers)
     end
   end
 end

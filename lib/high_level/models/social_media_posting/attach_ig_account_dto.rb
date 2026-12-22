@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      AttachIGAccountDTO = Data.define(:origin_id, :name, :avatar, :page_id, :company_id)
+      AttachIgAccountDto = Data.define(:origin_id, :name, :avatar, :page_id, :company_id)
     end
   end
 end

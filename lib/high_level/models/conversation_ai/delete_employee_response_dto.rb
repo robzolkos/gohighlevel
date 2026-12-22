@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      DeleteEmployeeResponseDTO = Data.define(:success, :id)
+      DeleteEmployeeResponseDto = Data.define(:success, :id)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      CreateCustomFieldsDTO = Data.define(:name, :data_type, :placeholder, :accepted_format, :is_multiple_file, :max_number_of_files, :text_box_list_options, :position, :model)
+      CreateCustomFieldsDto = Data.define(:name, :data_type, :placeholder, :accepted_format, :is_multiple_file, :max_number_of_files, :text_box_list_options, :position, :model)
     end
   end
 end

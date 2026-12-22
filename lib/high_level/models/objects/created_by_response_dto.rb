@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      CreatedByResponseDTO = Data.define(:channel, :created_at, :source, :source_id)
+      CreatedByResponseDto = Data.define(:channel, :created_at, :source, :source_id)
     end
   end
 end

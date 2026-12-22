@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleKeywordItemDTO = Data.define(:keyword, :match_type)
+      GoogleKeywordItemDto = Data.define(:keyword, :match_type)
     end
   end
 end

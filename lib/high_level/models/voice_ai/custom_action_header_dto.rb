@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      CustomActionHeaderDTO = Data.define(:key, :value)
+      CustomActionHeaderDto = Data.define(:key, :value)
     end
   end
 end

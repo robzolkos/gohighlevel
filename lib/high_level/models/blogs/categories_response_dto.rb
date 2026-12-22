@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      CategoriesResponseDTO = Data.define(:categories)
+      CategoriesResponseDto = Data.define(:categories)
     end
   end
 end

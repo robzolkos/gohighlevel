@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleBiddingStrategyDTO = Data.define(:type, :value)
+      GoogleBiddingStrategyDto = Data.define(:type, :value)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      RecurringTaskCreateDTO = Data.define(:title, :description, :contact_ids, :owners, :rrule_options, :ignore_task_creation)
+      RecurringTaskCreateDto = Data.define(:title, :description, :contact_ids, :owners, :rrule_options, :ignore_task_creation)
     end
   end
 end

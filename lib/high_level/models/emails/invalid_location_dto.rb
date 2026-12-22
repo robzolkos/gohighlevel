@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Emails
-      InvalidLocationDTO = Data.define(:status_code, :message)
+      InvalidLocationDto = Data.define(:status_code, :message)
     end
   end
 end

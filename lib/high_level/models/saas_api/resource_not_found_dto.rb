@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SaasApi
-      ResourceNotFoundDTO = Data.define(:status_code, :message)
+      ResourceNotFoundDto = Data.define(:status_code, :message)
     end
   end
 end

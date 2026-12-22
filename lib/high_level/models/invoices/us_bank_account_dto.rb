@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      USBankAccountDto = Data.define(:bank_name, :last4)
+      UsBankAccountDto = Data.define(:bank_name, :last4)
     end
   end
 end

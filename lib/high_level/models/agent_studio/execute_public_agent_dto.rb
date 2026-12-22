@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      ExecutePublicAgentDTO = Data.define(:message, :execution_id, :input_variables, :version_id, :attachments, :location_id, :contact_id)
+      ExecutePublicAgentDto = Data.define(:message, :execution_id, :input_variables, :version_id, :attachments, :location_id, :contact_id)
     end
   end
 end

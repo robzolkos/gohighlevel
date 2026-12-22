@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Conversations
-      CallDataDTO = Data.define(:to, :from, :status)
+      CallDataDto = Data.define(:to, :from, :status)
     end
   end
 end

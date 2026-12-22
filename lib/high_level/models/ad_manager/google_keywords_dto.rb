@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleKeywordsDTO = Data.define(:positives, :negatives)
+      GoogleKeywordsDto = Data.define(:positives, :negatives)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      GetPublishedAgentsResponseDTO = Data.define(:success, :message, :agents, :pagination)
+      GetPublishedAgentsResponseDto = Data.define(:success, :message, :agents, :pagination)
     end
   end
 end

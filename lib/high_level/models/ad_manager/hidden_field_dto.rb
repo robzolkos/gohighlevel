@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      HiddenFieldDTO = Data.define(:name, :value)
+      HiddenFieldDto = Data.define(:name, :value)
     end
   end
 end

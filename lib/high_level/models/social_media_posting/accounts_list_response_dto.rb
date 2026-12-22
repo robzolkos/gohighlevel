@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      AccountsListResponseDTO = Data.define(:success, :status_code, :message, :results)
+      AccountsListResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

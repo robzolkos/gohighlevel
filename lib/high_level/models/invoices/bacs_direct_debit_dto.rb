@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      BacsDirectDebitDTO = Data.define(:sort_code, :last4)
+      BacsDirectDebitDto = Data.define(:sort_code, :last4)
     end
   end
 end

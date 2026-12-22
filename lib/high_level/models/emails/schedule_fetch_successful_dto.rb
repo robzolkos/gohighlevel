@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Emails
-      ScheduleFetchSuccessfulDTO = Data.define(:schedules, :total, :trace_id)
+      ScheduleFetchSuccessfulDto = Data.define(:schedules, :total, :trace_id)
     end
   end
 end

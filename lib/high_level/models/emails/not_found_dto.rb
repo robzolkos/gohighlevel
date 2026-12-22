@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Emails
-      NotFoundDTO = Data.define(:status_code, :message, :error)
+      NotFoundDto = Data.define(:status_code, :message, :error)
     end
   end
 end

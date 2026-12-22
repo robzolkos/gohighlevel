@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module ConversationAi
-      Data.define(:contact_field_id, :description, :contact_update_examples)
+      UpdateContactFieldDto = Data.define(:contact_field_id, :description, :contact_update_examples)
     end
   end
 end

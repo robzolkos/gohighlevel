@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      MultipleChoiceOptionDTO = Data.define(:id, :text)
+      MultipleChoiceOptionDto = Data.define(:id, :text)
     end
   end
 end

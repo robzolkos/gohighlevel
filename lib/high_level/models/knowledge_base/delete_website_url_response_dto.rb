@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      DeleteWebsiteUrlResponseDTO = Data.define(:success)
+      DeleteWebsiteUrlResponseDto = Data.define(:success)
     end
   end
 end

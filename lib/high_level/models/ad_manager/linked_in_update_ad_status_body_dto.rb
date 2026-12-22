@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LinkedInUpdateAdStatusBodyDTO = Data.define(:operation_type, :type)
+      LinkedInUpdateAdStatusBodyDto = Data.define(:operation_type, :type)
     end
   end
 end

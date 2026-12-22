@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Opportunities
-      OpportunitySearchBodyDTO = Data.define(:location_id, :query, :limit, :page, :search_after, :additional_details)
+      OpportunitySearchBodyDto = Data.define(:location_id, :query, :limit, :page, :search_after, :additional_details)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      PromoteAndPublishResponseDTO = Data.define(:success, :message, :data)
+      PromoteAndPublishResponseDto = Data.define(:success, :message, :data)
     end
   end
 end

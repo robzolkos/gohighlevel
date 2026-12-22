@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Medias
-      GetFilesResponseDTO = Data.define(:files)
+      GetFilesResponseDto = Data.define(:files)
     end
   end
 end

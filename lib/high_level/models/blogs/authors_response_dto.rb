@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      AuthorsResponseDTO = Data.define(:authors)
+      AuthorsResponseDto = Data.define(:authors)
     end
   end
 end

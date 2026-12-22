@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      KnowledgeBaseMetadataDTO = Data.define(:faqs, :urls, :rich_text, :files, :web_searches, :tables)
+      KnowledgeBaseMetadataDto = Data.define(:faqs, :urls, :rich_text, :files, :web_searches, :tables)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      BlogResponseDTO = Data.define(:id, :name)
+      BlogResponseDto = Data.define(:id, :name)
     end
   end
 end

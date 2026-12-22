@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Funnels
-      RedirectResponseDTO = Data.define(:id, :location_id, :domain, :path, :path_lowercase, :type, :target, :action)
+      RedirectResponseDto = Data.define(:id, :location_id, :domain, :path, :path_lowercase, :type, :target, :action)
     end
   end
 end

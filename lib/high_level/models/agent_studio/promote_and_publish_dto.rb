@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      PromoteAndPublishDTO = Data.define(:location_id, :user_id, :user_name, :user_email)
+      PromoteAndPublishDto = Data.define(:location_id, :user_id, :user_name, :user_email)
     end
   end
 end

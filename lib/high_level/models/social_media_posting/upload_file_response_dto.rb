@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      UploadFileResponseDTO = Data.define(:success, :status_code, :message, :results)
+      UploadFileResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

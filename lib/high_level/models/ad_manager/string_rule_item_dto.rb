@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      StringRuleItemDTO = Data.define(:operator, :value)
+      StringRuleItemDto = Data.define(:operator, :value)
     end
   end
 end

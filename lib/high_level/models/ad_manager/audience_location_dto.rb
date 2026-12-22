@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudienceLocationDTO = Data.define(:key, :name, :type, :selection_type, :radius, :radius_unit, :geometry)
+      AudienceLocationDto = Data.define(:key, :name, :type, :selection_type, :radius, :radius_unit, :geometry)
     end
   end
 end

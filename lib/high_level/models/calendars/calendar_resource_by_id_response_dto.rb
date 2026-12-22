@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      CalendarResourceByIdResponseDTO = Data.define(:location_id, :name, :resource_type, :is_active, :description, :quantity, :out_of_service, :capacity, :calendar_ids)
+      CalendarResourceByIdResponseDto = Data.define(:location_id, :name, :resource_type, :is_active, :description, :quantity, :out_of_service, :capacity, :calendar_ids)
     end
   end
 end

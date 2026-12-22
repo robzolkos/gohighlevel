@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      ResourceDeleteResponseDTO = Data.define(:success)
+      ResourceDeleteResponseDto = Data.define(:success)
     end
   end
 end

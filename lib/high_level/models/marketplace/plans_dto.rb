@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Marketplace
-      PlansDTO = Data.define(:subscription, :usage)
+      PlansDto = Data.define(:subscription, :usage)
     end
   end
 end

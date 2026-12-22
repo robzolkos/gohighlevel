@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      GroupCreateDTO = Data.define(:location_id, :name, :description, :slug, :is_active)
+      GroupCreateDto = Data.define(:location_id, :name, :description, :slug, :is_active)
     end
   end
 end

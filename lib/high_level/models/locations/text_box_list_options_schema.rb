@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      Data.define(:label, :prefill_value)
+      TextBoxListOptionsSchema = Data.define(:label, :prefill_value)
     end
   end
 end

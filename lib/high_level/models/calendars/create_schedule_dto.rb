@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      CreateScheduleDTO = Data.define(:rules, :timezone, :location_id, :name, :user_id, :calendar_ids)
+      CreateScheduleDto = Data.define(:rules, :timezone, :location_id, :name, :user_id, :calendar_ids)
     end
   end
 end

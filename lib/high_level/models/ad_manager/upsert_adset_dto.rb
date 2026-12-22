@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertAdsetDTO = Data.define(:id, :location_id, :name, :page_id, :instagram_actor_id, :messaging_platforms, :whatsapp_number, :audience, :budget, :conversion_location, :custom_event_type, :pixel_id, :campaign_id)
+      UpsertAdsetDto = Data.define(:id, :location_id, :name, :page_id, :instagram_actor_id, :messaging_platforms, :whatsapp_number, :audience, :budget, :conversion_location, :custom_event_type, :pixel_id, :campaign_id)
     end
   end
 end

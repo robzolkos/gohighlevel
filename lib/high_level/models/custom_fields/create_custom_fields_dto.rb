@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module CustomFields
-      CreateCustomFieldsDTO = Data.define(:location_id, :name, :description, :placeholder, :show_in_forms, :options, :accepted_formats, :data_type, :field_key, :object_key, :max_file_limit, :allow_custom_option, :parent_id)
+      CreateCustomFieldsDto = Data.define(:location_id, :name, :description, :placeholder, :show_in_forms, :options, :accepted_formats, :data_type, :field_key, :object_key, :max_file_limit, :allow_custom_option, :parent_id)
     end
   end
 end

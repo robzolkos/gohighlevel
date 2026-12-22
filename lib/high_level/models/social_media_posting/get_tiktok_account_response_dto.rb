@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      GetTiktokAccountResponseDTO = Data.define(:success, :status_code, :message, :results)
+      GetTiktokAccountResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

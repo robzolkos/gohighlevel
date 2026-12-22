@@ -5,17 +5,11 @@ require "test_helper"
 module HighLevel
   # Regression: when a host app (typically Rails in CI/production) calls
   # `Zeitwerk::Loader.eager_load_all`, the gem's loader must not crash.
-  # Two classes of files used to break it:
+  # Optional storage backends top-level-require gems that aren't runtime
+  # deps (active_record, mongo, redis), so a missing gem → LoadError.
   #
-  #   1. Optional storage backends top-level-require gems that aren't
-  #      runtime deps (active_record, mongo, redis). Missing optional
-  #      gem → LoadError.
-  #   2. Generated model files define acronym-style constants
-  #      (e.g. AdCampaignDTO) that don't match Zeitwerk's default
-  #      inflection (AdCampaignDto) → Zeitwerk::NameError.
-  #
-  # `lib/high_level.rb` excludes both from eager loading. They remain
-  # autoloadable on demand.
+  # `lib/high_level.rb` excludes those from eager loading, along with the
+  # generated models (for boot time). All remain autoloadable on demand.
   class ZeitwerkEagerLoadTest < Minitest::Test
     GEM_LIB = File.expand_path("../../lib", __dir__)
 

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Associations
-      Data.define(:location_id, :association_id, :first_record_id, :second_record_id)
+      CreateRelationReqDto = Data.define(:location_id, :association_id, :first_record_id, :second_record_id)
     end
   end
 end

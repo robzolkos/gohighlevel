@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CreateConversationFormDTO = Data.define(:location_id, :name, :text, :questions)
+      CreateConversationFormDto = Data.define(:location_id, :name, :text, :questions)
     end
   end
 end

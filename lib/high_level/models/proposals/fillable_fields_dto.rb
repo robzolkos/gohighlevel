@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Proposals
-      FillableFieldsDTO = Data.define(:field_id, :is_required, :has_completed, :recipient, :entity_type, :id, :type, :value)
+      FillableFieldsDto = Data.define(:field_id, :is_required, :has_completed, :recipient, :entity_type, :id, :type, :value)
     end
   end
 end

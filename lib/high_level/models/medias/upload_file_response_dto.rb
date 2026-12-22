@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Medias
-      UploadFileResponseDTO = Data.define(:file_id, :url)
+      UploadFileResponseDto = Data.define(:file_id, :url)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      UpdateSingleActionDTO = Data.define(:agent_id, :location_id, :action_type, :name, :action_parameters)
+      UpdateSingleActionDto = Data.define(:agent_id, :location_id, :action_type, :name, :action_parameters)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      UpdateTagDTO = Data.define(:tag_ids)
+      UpdateTagDto = Data.define(:tag_ids)
     end
   end
 end

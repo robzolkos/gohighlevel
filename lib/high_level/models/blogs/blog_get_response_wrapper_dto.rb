@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Blogs
-      BlogGetResponseWrapperDTO = Data.define(:data)
+      BlogGetResponseWrapperDto = Data.define(:data)
     end
   end
 end

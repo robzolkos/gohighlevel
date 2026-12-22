@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AgentStudio
-      GetAgentByIdResponseDTO = Data.define(:success, :message, :agent, :trace_id)
+      GetAgentByIdResponseDto = Data.define(:success, :message, :agent, :trace_id)
     end
   end
 end

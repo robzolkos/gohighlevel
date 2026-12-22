@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      NotesDTO = Data.define(:user_id, :body)
+      NotesDto = Data.define(:user_id, :body)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Marketplace
-      SubscriptionPlanDTO = Data.define(:reselling_amount, :base_amount, :plan_id, :features, :payment_type, :name, :payment_time)
+      SubscriptionPlanDto = Data.define(:reselling_amount, :base_amount, :plan_id, :features, :payment_type, :name, :payment_time)
     end
   end
 end

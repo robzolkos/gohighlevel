@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      MediaDTO = Data.define(:src, :thumbnail_url, :selected_poster, :type, :name, :headline, :description, :link)
+      MediaDto = Data.define(:src, :thumbnail_url, :selected_poster, :type, :name, :headline, :description, :link)
     end
   end
 end

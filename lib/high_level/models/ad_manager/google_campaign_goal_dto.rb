@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleCampaignGoalDTO = Data.define(:type, :value, :is_custom_conversion_goal)
+      GoogleCampaignGoalDto = Data.define(:type, :value, :is_custom_conversion_goal)
     end
   end
 end

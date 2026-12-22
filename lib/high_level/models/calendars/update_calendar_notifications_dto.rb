@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      UpdateCalendarNotificationsDTO = Data.define(:receiver_type, :additional_email_ids, :additional_phone_numbers, :selected_users, :channel, :notification_type, :is_active, :deleted, :template_id, :body, :subject, :after_time, :before_time, :from_address, :from_number, :from_name)
+      UpdateCalendarNotificationsDto = Data.define(:receiver_type, :additional_email_ids, :additional_phone_numbers, :selected_users, :channel, :notification_type, :is_active, :deleted, :template_id, :body, :subject, :after_time, :before_time, :from_address, :from_number, :from_name)
     end
   end
 end

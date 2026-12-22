@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      AddFaqDTO = Data.define(:location_id, :question, :answer, :knowledge_base_id)
+      AddFaqDto = Data.define(:location_id, :question, :answer, :knowledge_base_id)
     end
   end
 end

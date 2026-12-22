@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      CreateKnowledgeBaseResponseDTO = Data.define(:success, :data)
+      CreateKnowledgeBaseResponseDto = Data.define(:success, :data)
     end
   end
 end

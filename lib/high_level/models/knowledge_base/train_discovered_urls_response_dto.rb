@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      TrainDiscoveredUrlsResponseDTO = Data.define(:success)
+      TrainDiscoveredUrlsResponseDto = Data.define(:success)
     end
   end
 end

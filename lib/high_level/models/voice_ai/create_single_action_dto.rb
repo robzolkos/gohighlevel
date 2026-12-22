@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      CreateSingleActionDTO = Data.define(:agent_id, :location_id, :action_type, :name, :action_parameters)
+      CreateSingleActionDto = Data.define(:agent_id, :location_id, :action_type, :name, :action_parameters)
     end
   end
 end

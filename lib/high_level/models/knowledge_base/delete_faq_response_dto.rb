@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      DeleteFaqResponseDTO = Data.define(:success)
+      DeleteFaqResponseDto = Data.define(:success)
     end
   end
 end

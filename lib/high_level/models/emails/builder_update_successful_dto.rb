@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Emails
-      BuilderUpdateSuccessfulDTO = Data.define(:ok, :trace_id, :preview_url, :template_download_url)
+      BuilderUpdateSuccessfulDto = Data.define(:ok, :trace_id, :preview_url, :template_download_url)
     end
   end
 end

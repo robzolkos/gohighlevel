@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SaasApi
-      InternalServerErrorDTO = Data.define(:status_code, :message)
+      InternalServerErrorDto = Data.define(:status_code, :message)
     end
   end
 end

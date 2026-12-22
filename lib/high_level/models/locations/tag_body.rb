@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      Data.define(:name)
+      TagBody = Data.define(:name)
     end
   end
 end

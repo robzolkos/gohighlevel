@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      RuleOperandDTO = Data.define(:lookback_window_days, :rule)
+      RuleOperandDto = Data.define(:lookback_window_days, :rule)
     end
   end
 end

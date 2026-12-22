@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      CalendarDeleteSuccessfulResponseDTO = Data.define(:success)
+      CalendarDeleteSuccessfulResponseDto = Data.define(:success)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      UpdateKnowledgeBaseDTO = Data.define(:name, :description)
+      UpdateKnowledgeBaseDto = Data.define(:name, :description)
     end
   end
 end

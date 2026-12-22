@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      IntervalDTO = Data.define(:start_hour, :end_hour, :start_minute, :end_minute)
+      IntervalDto = Data.define(:start_hour, :end_hour, :start_minute, :end_minute)
     end
   end
 end

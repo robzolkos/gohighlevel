@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      DiscoverWebsiteRequestDTO = Data.define(:location_id, :url, :option, :knowledge_base_id)
+      DiscoverWebsiteRequestDto = Data.define(:location_id, :url, :option, :knowledge_base_id)
     end
   end
 end

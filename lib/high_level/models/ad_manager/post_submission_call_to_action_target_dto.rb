@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      PostSubmissionCallToActionTargetDTO = Data.define(:landing_page_url)
+      PostSubmissionCallToActionTargetDto = Data.define(:landing_page_url)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LinkedInCreateLeadFormBodyDTO = Data.define(:owner, :creation_locale, :name, :state, :content, :hidden_fields)
+      LinkedInCreateLeadFormBodyDto = Data.define(:owner, :creation_locale, :name, :state, :content, :hidden_fields)
     end
   end
 end

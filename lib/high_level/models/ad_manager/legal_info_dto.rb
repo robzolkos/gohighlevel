@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      LegalInfoDTO = Data.define(:consents, :privacy_policy_url, :legal_disclaimer)
+      LegalInfoDto = Data.define(:consents, :privacy_policy_url, :legal_disclaimer)
     end
   end
 end

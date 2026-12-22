@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      GetAllKnowledgeBasesPaginatedResponseDTO = Data.define(:success, :data)
+      GetAllKnowledgeBasesPaginatedResponseDto = Data.define(:success, :data)
     end
   end
 end

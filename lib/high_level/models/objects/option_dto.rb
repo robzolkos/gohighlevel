@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Objects
-      OptionDTO = Data.define(:key, :label, :url)
+      OptionDto = Data.define(:key, :label, :url)
     end
   end
 end

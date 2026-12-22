@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      BecsDirectDebitDTO = Data.define(:bsb_number, :last4)
+      BecsDirectDebitDto = Data.define(:bsb_number, :last4)
     end
   end
 end

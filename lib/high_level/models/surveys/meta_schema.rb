@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Surveys
-      Data.define(:total, :current_page, :next_page, :prev_page)
+      MetaSchema = Data.define(:total, :current_page, :next_page, :prev_page)
     end
   end
 end

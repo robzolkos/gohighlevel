@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      KnowledgeBaseDataDTO = Data.define(:id, :name, :name_lower_case, :location_id, :kb_metadata, :deleted, :created_at, :updated_at)
+      KnowledgeBaseDataDto = Data.define(:id, :name, :name_lower_case, :location_id, :kb_metadata, :deleted, :created_at, :updated_at)
     end
   end
 end

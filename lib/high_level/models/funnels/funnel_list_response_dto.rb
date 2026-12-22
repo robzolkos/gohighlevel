@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Funnels
-      FunnelListResponseDTO = Data.define(:funnels, :count, :trace_id)
+      FunnelListResponseDto = Data.define(:funnels, :count, :trace_id)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      CrawlingStatusDataDTO = Data.define(:aggregate, :operation_details)
+      CrawlingStatusDataDto = Data.define(:aggregate, :operation_details)
     end
   end
 end

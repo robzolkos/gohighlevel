@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CallAssetPayloadDTO = Data.define(:phone_number, :country_code, :call_conversion_action, :ad_schedule_targets, :resource_name)
+      CallAssetPayloadDto = Data.define(:phone_number, :country_code, :call_conversion_action, :ad_schedule_targets, :resource_name)
     end
   end
 end

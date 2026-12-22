@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleAdScheduleDTO = Data.define(:day_of_week, :from, :to)
+      GoogleAdScheduleDto = Data.define(:day_of_week, :from, :to)
     end
   end
 end

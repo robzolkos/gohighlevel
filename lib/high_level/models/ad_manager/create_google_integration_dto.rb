@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      CreateGoogleIntegrationDTO = Data.define(:location_id, :ad_account_id, :mcc_id)
+      CreateGoogleIntegrationDto = Data.define(:location_id, :ad_account_id, :mcc_id)
     end
   end
 end

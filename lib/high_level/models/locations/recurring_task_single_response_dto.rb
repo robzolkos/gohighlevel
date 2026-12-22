@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Locations
-      RecurringTaskSingleResponseDTO = Data.define(:recurring_task)
+      RecurringTaskSingleResponseDto = Data.define(:recurring_task)
     end
   end
 end

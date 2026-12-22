@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      CreatePostDTO = Data.define(:account_ids, :summary, :media, :status, :schedule_date, :created_by, :follow_up_comment, :og_tags_details, :type, :post_approval_details, :schedule_time_updated, :tags, :category_id, :tiktok_post_details, :gmb_post_details, :user_id)
+      CreatePostDto = Data.define(:account_ids, :summary, :media, :status, :schedule_date, :created_by, :follow_up_comment, :og_tags_details, :type, :post_approval_details, :schedule_time_updated, :tags, :category_id, :tiktok_post_details, :gmb_post_details, :user_id)
     end
   end
 end

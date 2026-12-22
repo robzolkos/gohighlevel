@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Funnels
-      FunnelPageResponseDTO = Data.define(:id, :location_id, :funnel_id, :name, :step_id, :deleted, :updated_at)
+      FunnelPageResponseDto = Data.define(:id, :location_id, :funnel_id, :name, :step_id, :deleted, :updated_at)
     end
   end
 end

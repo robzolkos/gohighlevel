@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      SetAccountsDTO = Data.define(:account_ids, :file_path, :rows_count, :file_name, :approver, :user_id)
+      SetAccountsDto = Data.define(:account_ids, :file_path, :rows_count, :file_name, :approver, :user_id)
     end
   end
 end

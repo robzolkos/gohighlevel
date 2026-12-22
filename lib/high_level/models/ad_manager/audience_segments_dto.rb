@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      AudienceSegmentsDTO = Data.define(:custom_audiences, :user_lists, :user_interests)
+      AudienceSegmentsDto = Data.define(:custom_audiences, :user_lists, :user_interests)
     end
   end
 end

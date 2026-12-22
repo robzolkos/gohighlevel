@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      DeletePostSuccessfulResponseDTO = Data.define(:success, :status_code, :message, :results)
+      DeletePostSuccessfulResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      CreatePostSuccessfulResponseDTO = Data.define(:success, :status_code, :message, :results)
+      CreatePostSuccessfulResponseDto = Data.define(:success, :status_code, :message, :results)
     end
   end
 end

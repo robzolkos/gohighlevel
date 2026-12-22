@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      PostSubmissionInfoDTO = Data.define(:message, :call_to_action)
+      PostSubmissionInfoDto = Data.define(:message, :call_to_action)
     end
   end
 end

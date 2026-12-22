@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module SocialMediaPosting
-      SetAccountsResponseDTO = Data.define(:success, :status_code, :message)
+      SetAccountsResponseDto = Data.define(:success, :status_code, :message)
     end
   end
 end

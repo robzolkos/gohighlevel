@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      GoogleYouTubeVideoLinkDTO = Data.define(:youtube_video_id)
+      GoogleYouTubeVideoLinkDto = Data.define(:youtube_video_id)
     end
   end
 end

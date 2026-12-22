@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Invoices
-      EstimateTemplateResponseDTO = Data.define(:alt_id, :alt_type, :id, :live_mode, :deleted, :name, :currency, :business_details, :items, :discount, :title, :estimate_number_prefix, :attachments, :updated_by, :total, :created_at, :updated_at, :v, :automatic_taxes_enabled, :terms_notes)
+      EstimateTemplateResponseDto = Data.define(:alt_id, :alt_type, :id, :live_mode, :deleted, :name, :currency, :business_details, :items, :discount, :title, :estimate_number_prefix, :attachments, :updated_by, :total, :created_at, :updated_at, :v, :automatic_taxes_enabled, :terms_notes)
     end
   end
 end

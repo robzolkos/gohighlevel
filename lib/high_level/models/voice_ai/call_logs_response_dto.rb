@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module VoiceAi
-      CallLogsResponseDTO = Data.define(:total, :page, :page_size, :call_logs)
+      CallLogsResponseDto = Data.define(:total, :page, :page_size, :call_logs)
     end
   end
 end

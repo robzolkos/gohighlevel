@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module Calendars
-      BlockSlotCreateRequestDTO = Data.define(:title, :calendar_id, :assigned_user_id, :location_id, :start_time, :end_time)
+      BlockSlotCreateRequestDto = Data.define(:title, :calendar_id, :assigned_user_id, :location_id, :start_time, :end_time)
     end
   end
 end

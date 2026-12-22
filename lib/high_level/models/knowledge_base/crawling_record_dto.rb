@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module KnowledgeBase
-      CrawlingRecordDTO = Data.define(:url, :id, :title, :error)
+      CrawlingRecordDto = Data.define(:url, :id, :title, :error)
     end
   end
 end

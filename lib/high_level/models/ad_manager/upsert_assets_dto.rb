@@ -6,7 +6,7 @@
 module HighLevel
   module Models
     module AdManager
-      UpsertAssetsDTO = Data.define(:location_id, :type, :payload)
+      UpsertAssetsDto = Data.define(:location_id, :type, :payload)
     end
   end
 end
