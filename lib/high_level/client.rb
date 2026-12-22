@@ -4,7 +4,7 @@ module HighLevel
   # The entry point for the SDK. Construct one with credentials, then
   # reach each API app as a resource: +client.contacts+,
   # +client.calendars+, and so on (see +RESOURCE_REGISTRY+). OAuth flows
-  # live on +client.oauth+.
+  # live on +client.oauth+, and the v3 API on +client.v3+.
   #
   # @!attribute [r] config
   #   @return [HighLevel::Configuration] the resolved, immutable configuration
@@ -14,6 +14,8 @@ module HighLevel
   # @!attribute [r] oauth
   #   @return [HighLevel::Oauth] the OAuth flow client
   class Client
+    include ResourceAccessors
+
     attr_reader :config, :connection, :oauth
 
     # @param config [HighLevel::Configuration, Hash, nil] a configuration
@@ -29,22 +31,19 @@ module HighLevel
       @connection = build_connection
     end
 
-    # @return [Boolean] whether +name+ is a registered resource accessor
-    def respond_to_missing?(name, include_private = false)
-      RESOURCE_REGISTRY.key?(name) || super
-    end
-
-    # Resolves +client.<app>+ to a memoized resource instance via
-    # +RESOURCE_REGISTRY+.
-    def method_missing(name, *args, **kwargs, &block)
-      klass = RESOURCE_REGISTRY[name]
-      return super unless klass && args.empty? && kwargs.empty? && block.nil?
-
-      @resources ||= {}
-      @resources[name] ||= klass.new(self)
+    # The v3 API, which HighLevel publishes alongside the original one.
+    #
+    # @return [HighLevel::V3::Client] resource accessors for the v3 API,
+    #   sharing this client's connection and credentials
+    def v3
+      @v3 ||= V3::Client.new(self)
     end
 
     private
+
+    def resource_registry = RESOURCE_REGISTRY
+
+    def build_resource(klass) = klass.new(self)
 
     def coerce_config(config, opts)
       case config

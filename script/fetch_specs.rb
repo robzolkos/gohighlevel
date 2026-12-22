@@ -12,7 +12,7 @@ require "open3"
 require "time"
 
 REPO = "https://github.com/GoHighLevel/highlevel-api-docs.git"
-PIN_SHA = "192cd68b065a7423c543d82721eb8644cdc883c7"
+PIN_SHA = "0af86a4cbd48c66a4071c7e509d1079f9f10ed17"
 ROOT = File.expand_path("..", __dir__)
 DEST = File.join(ROOT, "vendor/openapi")
 VERSION_FILE = File.join(DEST, "VERSION")

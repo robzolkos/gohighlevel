@@ -26,6 +26,9 @@ WATCHED = %w[
   lib/high_level/resources
   lib/high_level/models
   lib/high_level/resource_registry.rb
+  lib/high_level/v3/resources
+  lib/high_level/v3/models
+  lib/high_level/v3/resource_registry.rb
 ].freeze
 REPO_URL = "https://github.com/GoHighLevel/highlevel-api-docs.git"
 

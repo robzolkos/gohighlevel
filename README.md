@@ -2,7 +2,7 @@
 
 A Ruby SDK for the [HighLevel](https://highlevel.com) (GoHighLevel) API.
 
-- Resource methods generated from the official OpenAPI spec — 40 apps, 700+ endpoints.
+- Resource methods generated from the official OpenAPI spec — 40 apps and 570+ endpoints, plus the v3 API with 41 apps and 620+ endpoints.
 - Runtime behaviour (auth resolution, OAuth refresh, webhook verification) hand-written and tested against the canonical docs.
 - Faraday 2 transport, Zeitwerk loader, immutable per-client configuration — no global mutable state.
 - Ruby 3.3+.
@@ -36,6 +36,22 @@ tasks = client.contacts.get_all_tasks(contact_id: "contact-456")
 ```
 
 Resource method names are the spec's `operationId` in snake_case. Path parameters are required keyword arguments; query parameters are optional keyword arguments; a request body (when the endpoint declares one) is the `body:` keyword argument.
+
+### v3 API
+
+HighLevel publishes a v3 API alongside the original one. Reach it through `client.v3`:
+
+```ruby
+client.v3.chat_widget.list_chat_widget(location_id: "loc-123")
+client.v3.contacts.get_contact(contact_id: "contact-456")
+```
+
+It uses the same credentials, token refresh and error handling as the rest of the client. Some things to know before moving a call over:
+
+- Parameters and responses differ from the original API on some endpoints, so check each one.
+- Three apps have new names: `ad_manager` is `ad_publishing`, `saas_api` is `saas`, and `social_media_posting` is `social_planner`.
+- Each v3 method sends the `Version` header its spec asks for. `api_version` applies only to the original API and to the few v3 endpoints that don't specify a version.
+- OAuth stays on `client.oauth`.
 
 ### File uploads
 

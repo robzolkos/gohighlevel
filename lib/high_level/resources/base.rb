@@ -30,9 +30,14 @@ module HighLevel
       # @param headers [Hash, nil] extra request headers
       # @param multipart [Boolean] whether to send the body as
       #   +multipart/form-data+ rather than JSON
+      # @param version [String, nil] the API version this operation
+      #   requires; defaults to {Configuration#api_version}
       # @return [Object] the parsed response body
-      def request(method:, path:, security:, params: nil, body: nil, headers: nil, multipart: false)
-        headers = { "Content-Type" => "multipart/form-data" }.merge(headers || {}) if multipart
+      def request(method:, path:, security:, params: nil, body: nil, headers: nil, multipart: false, version: nil)
+        headers = {
+          "Content-Type" => ("multipart/form-data" if multipart),
+          "Version" => version
+        }.compact.merge(headers || {})
         response = @client.connection.run_request(method, path, body, headers) do |req|
           req.params.update(params) if params
           req.options.context = security_context(security)

@@ -10,6 +10,9 @@ SimpleCov.start do
   # number for hand-written code. (Resources::Base is hand-written.)
   skip "/lib/high_level/models/"
   skip "/lib/high_level/resource_registry.rb"
+  skip "/lib/high_level/v3/models/"
+  skip "/lib/high_level/v3/resources/"
+  skip "/lib/high_level/v3/resource_registry.rb"
   skip do |src|
     src.filename.include?("/lib/high_level/resources/") &&
       !src.filename.end_with?("/base.rb")

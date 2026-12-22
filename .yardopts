@@ -8,6 +8,9 @@ lib/high_level/version.rb
 lib/high_level/errors.rb
 lib/high_level/configuration.rb
 lib/high_level/client.rb
+lib/high_level/resource_accessors.rb
+lib/high_level/v3.rb
+lib/high_level/v3/client.rb
 lib/high_level/oauth.rb
 lib/high_level/token_resolver.rb
 lib/high_level/token_refresher.rb
