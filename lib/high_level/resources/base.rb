@@ -28,18 +28,26 @@ module HighLevel
       # @param params [Hash, nil] query parameters
       # @param body [Object, nil] the request body
       # @param headers [Hash, nil] extra request headers
+      # @param multipart [Boolean] whether to send the body as
+      #   +multipart/form-data+ rather than JSON
       # @return [Object] the parsed response body
-      def request(method:, path:, security:, params: nil, body: nil, headers: nil)
-        response = @client.connection.run_request(method, path, body, nil) do |req|
-          req.params.update(params) if params && !params.empty?
-          headers&.each { |k, v| req.headers[k] = v }
-          req.options.context = {
-            HighLevel::Middleware::Authentication::CONTEXT_KEY => {
-              security_requirements: Array(security)
-            }
-          }
+      def request(method:, path:, security:, params: nil, body: nil, headers: nil, multipart: false)
+        headers = { "Content-Type" => "multipart/form-data" }.merge(headers || {}) if multipart
+        response = @client.connection.run_request(method, path, body, headers) do |req|
+          req.params.update(params) if params
+          req.options.context = security_context(security)
         end
         response.body
+      end
+
+      private
+
+      def security_context(security)
+        {
+          HighLevel::Middleware::Authentication::CONTEXT_KEY => {
+            security_requirements: Array(security)
+          }
+        }
       end
     end
   end

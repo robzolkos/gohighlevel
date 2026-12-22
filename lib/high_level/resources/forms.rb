@@ -25,7 +25,8 @@ module HighLevel
           path: "/forms/upload-custom-files",
           security: %w[bearer Location-Access],
           params: { "contactId" => contact_id, "locationId" => location_id }.compact,
-          body: body
+          body: body,
+          multipart: true
         )
       end
 

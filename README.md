@@ -37,6 +37,15 @@ tasks = client.contacts.get_all_tasks(contact_id: "contact-456")
 
 Resource method names are the spec's `operationId` in snake_case. Path parameters are required keyword arguments; query parameters are optional keyword arguments; a request body (when the endpoint declares one) is the `body:` keyword argument.
 
+### File uploads
+
+Wrap files in `Faraday::Multipart::FilePart`. Upload endpoints are sent as `multipart/form-data`.
+
+```ruby
+file = Faraday::Multipart::FilePart.new("logo.png", "image/png")
+client.medias.upload_media_content(body: { file: file, name: "Logo" })
+```
+
 ## Authentication
 
 `HighLevel::Client.new` accepts one of four credential modes. Configuration is immutable and per-instance.

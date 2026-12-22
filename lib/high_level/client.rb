@@ -94,6 +94,7 @@ module HighLevel
         f.use Middleware::Instrumentation, instrumenter: @config.instrumenter
         f.use Middleware::RefreshOn401, refresher: refresher, resolver: resolver
         f.use Middleware::Authentication, config: @config, resolver: resolver
+        f.request :multipart
         f.request :json
         f.use Middleware::ErrorHandler
         f.response :json, content_type: /\bjson\b/

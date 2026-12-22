@@ -1077,7 +1077,7 @@ module HighLevel
       # Create lead form
       #
       # Create a new LinkedIn lead gen form for an ad account
-      def li_create_lead_form(body:, location_id: nil, **_opts)
+      def li_create_lead_form(account_id:, body:, location_id: nil, **_opts)
         request(
           method: :post,
           path: "/ad-publishing/linkedin/#{account_id}/form",

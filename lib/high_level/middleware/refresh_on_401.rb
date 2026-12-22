@@ -24,22 +24,39 @@ module HighLevel
 
       # Invokes the downstream stack; on a 401 attempts one refresh+retry.
       def call(env)
+        # Encoding replaces env.body, but both the resource lookup and the
+        # retry need the body as the caller passed it.
+        body = env.body
         @app.call(env)
       rescue HighLevel::UnauthorizedError => e
         raise e if already_retried?(env)
 
-        resource_id = resolve_resource_id(env)
-        raise e if resource_id.nil?
-
-        new_token = @refresher.refresh_for(resource_id: resource_id)
+        env.body = body
+        new_token = refresh_token_for(env)
         raise e if new_token.nil?
 
-        mark_retried(env)
-        env.request_headers["Authorization"] = "Bearer #{new_token}"
-        @app.call(env)
+        retry_with(new_token, env)
       end
 
       private
+
+      def refresh_token_for(env)
+        resource_id = resolve_resource_id(env)
+        @refresher.refresh_for(resource_id: resource_id) if resource_id
+      end
+
+      def retry_with(token, env)
+        mark_retried(env)
+        rewind_files(env.body)
+        env.request_headers["Authorization"] = "Bearer #{token}"
+        @app.call(env)
+      end
+
+      def rewind_files(body)
+        return unless body.is_a?(Hash)
+
+        body.each_value { |value| value.rewind if value.respond_to?(:rewind) }
+      end
 
       def already_retried?(env)
         ctx = env.request&.context

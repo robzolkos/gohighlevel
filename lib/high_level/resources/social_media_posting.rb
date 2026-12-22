@@ -131,7 +131,7 @@ module HighLevel
       #
       # 2.However, It will only get deleted in Highlevel database but still
       #                    it is recommended to be cautious of this operation.
-      def bulk_delete_social_planner_posts(body:, **_opts)
+      def bulk_delete_social_planner_posts(location_id:, body:, **_opts)
         request(
           method: :post,
           path: "/social-media-posting/#{location_id}/posts/bulk-delete",
@@ -415,7 +415,8 @@ module HighLevel
           method: :post,
           path: "/social-media-posting/#{location_id}/csv",
           security: ["bearer"],
-          body: body
+          body: body,
+          multipart: true
         )
       end
 
