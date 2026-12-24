@@ -5,7 +5,7 @@ source "https://rubygems.org"
 gemspec
 
 group :development, :test do
-  gem "minitest", "~> 6.0"
+  gem "minitest", "~> 6.1"
   gem "rake", "~> 13.0"
   gem "rubocop", "~> 1.89"
   gem "simplecov", "~> 1.1", require: false
