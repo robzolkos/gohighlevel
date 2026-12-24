@@ -16,5 +16,5 @@ group :development, :test do
   # backend contract tests exercise each one.
   gem "activerecord", "~> 8.1"
   gem "redis", "~> 6.0"
-  gem "sqlite3", "~> 2.9"
+  gem "sqlite3", "~> 2.10"
 end
